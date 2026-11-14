@@ -12843,7 +12843,7 @@ const QUESTION_BANK = [
   {
     "id": 616,
     "disciplina": "Física",
-    "assunto": "Grandezas e vetores",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Fácil",
@@ -12866,7 +12866,7 @@ const QUESTION_BANK = [
   {
     "id": 617,
     "disciplina": "Física",
-    "assunto": "Grandezas e vetores",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Fácil",
@@ -12889,7 +12889,7 @@ const QUESTION_BANK = [
   {
     "id": 618,
     "disciplina": "Física",
-    "assunto": "Grandezas e vetores",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -14269,7 +14269,7 @@ const QUESTION_BANK = [
   {
     "id": 678,
     "disciplina": "Matemática",
-    "assunto": "Grandezas proporcionais",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -15258,7 +15258,7 @@ const QUESTION_BANK = [
   {
     "id": 721,
     "disciplina": "Física",
-    "assunto": "Grandezas e vetores",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -16477,7 +16477,7 @@ const QUESTION_BANK = [
   {
     "id": 774,
     "disciplina": "Matemática",
-    "assunto": "Grandezas proporcionais",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -16500,7 +16500,7 @@ const QUESTION_BANK = [
   {
     "id": 775,
     "disciplina": "Matemática",
-    "assunto": "Grandezas proporcionais",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20134,7 +20134,7 @@ const QUESTION_BANK = [
   {
     "id": 942,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20157,7 +20157,7 @@ const QUESTION_BANK = [
   {
     "id": 943,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20180,7 +20180,7 @@ const QUESTION_BANK = [
   {
     "id": 944,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20203,7 +20203,7 @@ const QUESTION_BANK = [
   {
     "id": 945,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20226,7 +20226,7 @@ const QUESTION_BANK = [
   {
     "id": 946,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20249,7 +20249,7 @@ const QUESTION_BANK = [
   {
     "id": 947,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20272,7 +20272,7 @@ const QUESTION_BANK = [
   {
     "id": 948,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20295,7 +20295,7 @@ const QUESTION_BANK = [
   {
     "id": 949,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20318,7 +20318,7 @@ const QUESTION_BANK = [
   {
     "id": 950,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20341,7 +20341,7 @@ const QUESTION_BANK = [
   {
     "id": 951,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20364,7 +20364,7 @@ const QUESTION_BANK = [
   {
     "id": 952,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20387,7 +20387,7 @@ const QUESTION_BANK = [
   {
     "id": 953,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20410,7 +20410,7 @@ const QUESTION_BANK = [
   {
     "id": 954,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20433,7 +20433,7 @@ const QUESTION_BANK = [
   {
     "id": 955,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20456,7 +20456,7 @@ const QUESTION_BANK = [
   {
     "id": 956,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20479,7 +20479,7 @@ const QUESTION_BANK = [
   {
     "id": 957,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20502,7 +20502,7 @@ const QUESTION_BANK = [
   {
     "id": 958,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20525,7 +20525,7 @@ const QUESTION_BANK = [
   {
     "id": 959,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20548,7 +20548,7 @@ const QUESTION_BANK = [
   {
     "id": 960,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20571,7 +20571,7 @@ const QUESTION_BANK = [
   {
     "id": 961,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20594,7 +20594,7 @@ const QUESTION_BANK = [
   {
     "id": 962,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20617,7 +20617,7 @@ const QUESTION_BANK = [
   {
     "id": 963,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20640,7 +20640,7 @@ const QUESTION_BANK = [
   {
     "id": 964,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20663,7 +20663,7 @@ const QUESTION_BANK = [
   {
     "id": 965,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20686,7 +20686,7 @@ const QUESTION_BANK = [
   {
     "id": 966,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20709,7 +20709,7 @@ const QUESTION_BANK = [
   {
     "id": 967,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20732,7 +20732,7 @@ const QUESTION_BANK = [
   {
     "id": 968,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20755,7 +20755,7 @@ const QUESTION_BANK = [
   {
     "id": 969,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Regra de três e proporcionalidade",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20778,7 +20778,7 @@ const QUESTION_BANK = [
   {
     "id": 970,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20801,7 +20801,7 @@ const QUESTION_BANK = [
   {
     "id": 971,
     "disciplina": "Matemática",
-    "assunto": "Sistema de unidades e regra de três",
+    "assunto": "Sistema métrico e unidades de medida",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -20824,7 +20824,7 @@ const QUESTION_BANK = [
   {
     "id": 972,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20847,7 +20847,7 @@ const QUESTION_BANK = [
   {
     "id": 973,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20870,7 +20870,7 @@ const QUESTION_BANK = [
   {
     "id": 974,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20893,7 +20893,7 @@ const QUESTION_BANK = [
   {
     "id": 975,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20916,7 +20916,7 @@ const QUESTION_BANK = [
   {
     "id": 976,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20939,7 +20939,7 @@ const QUESTION_BANK = [
   {
     "id": 977,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20962,7 +20962,7 @@ const QUESTION_BANK = [
   {
     "id": 978,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -20985,7 +20985,7 @@ const QUESTION_BANK = [
   {
     "id": 979,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -21008,7 +21008,7 @@ const QUESTION_BANK = [
   {
     "id": 980,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -21031,7 +21031,7 @@ const QUESTION_BANK = [
   {
     "id": 981,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -21054,7 +21054,7 @@ const QUESTION_BANK = [
   {
     "id": 982,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -21077,7 +21077,7 @@ const QUESTION_BANK = [
   {
     "id": 983,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -21100,7 +21100,7 @@ const QUESTION_BANK = [
   {
     "id": 984,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -21123,7 +21123,7 @@ const QUESTION_BANK = [
   {
     "id": 985,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -21146,7 +21146,7 @@ const QUESTION_BANK = [
   {
     "id": 986,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -21169,7 +21169,7 @@ const QUESTION_BANK = [
   {
     "id": 987,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21192,7 +21192,7 @@ const QUESTION_BANK = [
   {
     "id": 988,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21215,7 +21215,7 @@ const QUESTION_BANK = [
   {
     "id": 989,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21238,7 +21238,7 @@ const QUESTION_BANK = [
   {
     "id": 990,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21261,7 +21261,7 @@ const QUESTION_BANK = [
   {
     "id": 991,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21284,7 +21284,7 @@ const QUESTION_BANK = [
   {
     "id": 992,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21307,7 +21307,7 @@ const QUESTION_BANK = [
   {
     "id": 993,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21330,7 +21330,7 @@ const QUESTION_BANK = [
   {
     "id": 994,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21353,7 +21353,7 @@ const QUESTION_BANK = [
   {
     "id": 995,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21376,7 +21376,7 @@ const QUESTION_BANK = [
   {
     "id": 996,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21399,7 +21399,7 @@ const QUESTION_BANK = [
   {
     "id": 997,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21422,7 +21422,7 @@ const QUESTION_BANK = [
   {
     "id": 998,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21445,7 +21445,7 @@ const QUESTION_BANK = [
   {
     "id": 999,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21468,7 +21468,7 @@ const QUESTION_BANK = [
   {
     "id": 1000,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Grandezas físicas, unidades e vetores",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Difícil",
@@ -21491,7 +21491,7 @@ const QUESTION_BANK = [
   {
     "id": 1001,
     "disciplina": "Física",
-    "assunto": "Grandezas físicas e escalas termométricas",
+    "assunto": "Escalas termométricas",
     "banca": "IDECAN",
     "ano": 2026,
     "dificuldade": "Difícil",
