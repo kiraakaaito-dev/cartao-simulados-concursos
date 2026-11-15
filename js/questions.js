@@ -13533,7 +13533,7 @@ const QUESTION_BANK = [
   {
     "id": 646,
     "disciplina": "Biologia",
-    "assunto": "Citologia",
+    "assunto": "Membrana plasmática e transportes celulares",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Fácil",
@@ -13556,7 +13556,7 @@ const QUESTION_BANK = [
   {
     "id": 647,
     "disciplina": "Biologia",
-    "assunto": "Citologia",
+    "assunto": "Citoplasma e organelas",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Fácil",
@@ -13579,7 +13579,7 @@ const QUESTION_BANK = [
   {
     "id": 648,
     "disciplina": "Biologia",
-    "assunto": "Citologia",
+    "assunto": "Citoplasma e organelas",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -15833,7 +15833,7 @@ const QUESTION_BANK = [
   {
     "id": 746,
     "disciplina": "Biologia",
-    "assunto": "Citologia",
+    "assunto": "Membrana plasmática e transportes celulares",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -15856,7 +15856,7 @@ const QUESTION_BANK = [
   {
     "id": 747,
     "disciplina": "Biologia",
-    "assunto": "Citologia",
+    "assunto": "Citoplasma e organelas",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Médio",
@@ -15879,7 +15879,7 @@ const QUESTION_BANK = [
   {
     "id": 748,
     "disciplina": "Biologia",
-    "assunto": "Citologia",
+    "assunto": "Citoplasma e organelas",
     "banca": "Instituto AOCP",
     "ano": 2026,
     "dificuldade": "Fácil",
@@ -21507,6 +21507,1593 @@ const QUESTION_BANK = [
     "gabarito": "D",
     "comentario": "68 °F equivalem a 5 × (68 − 32)/9 = 20 °C. Os dois corpos têm a mesma temperatura, logo estão em equilíbrio térmico e não há fluxo líquido de calor. Comparar valores numéricos de escalas diferentes é um erro.",
     "fundamento": "Física: escalas termométricas e equilíbrio térmico.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1002,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "De acordo com o modelo do mosaico fluido, proposto por Singer e Nicolson, a membrana plasmática é formada por",
+    "alternativas": {
+      "A": "uma camada contínua de celulose revestida por proteínas fixas.",
+      "B": "duas camadas de proteínas separadas por uma camada de DNA.",
+      "C": "uma única camada de fosfolipídios rígida, sem proteínas.",
+      "D": "uma camada de carboidratos sobre uma bicamada de colesterol.",
+      "E": "uma bicamada de fosfolipídios na qual proteínas estão inseridas ou associadas, com mobilidade lateral."
+    },
+    "gabarito": "E",
+    "comentario": "No modelo do mosaico fluido, a membrana é uma bicamada lipídica fluida, com proteínas inseridas (integrais) ou apoiadas (periféricas) que podem se deslocar lateralmente.",
+    "fundamento": "Citologia: membrana plasmática. Modelo do mosaico fluido.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1003,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Os fosfolipídios da membrana plasmática são moléculas anfipáticas. Isso significa que cada molécula apresenta",
+    "alternativas": {
+      "A": "apenas regiões polares, solúveis em água.",
+      "B": "apenas regiões apolares, insolúveis em água.",
+      "C": "duas regiões carregadas positivamente.",
+      "D": "uma região de proteína e outra de carboidrato.",
+      "E": "uma região polar (hidrofílica) e uma região apolar (hidrofóbica)."
+    },
+    "gabarito": "E",
+    "comentario": "A cabeça (fosfato) é polar e voltada para a água; as caudas de ácidos graxos são apolares e voltam-se para o interior da bicamada.",
+    "fundamento": "Citologia: membrana plasmática. Fosfolipídios.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1004,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Nas células animais, o colesterol presente na membrana plasmática tem como função principal",
+    "alternativas": {
+      "A": "sintetizar proteínas de membrana.",
+      "B": "armazenar energia na forma de ATP.",
+      "C": "formar a parede celular.",
+      "D": "modular a fluidez e a estabilidade da membrana.",
+      "E": "transportar oxigênio para o interior da célula."
+    },
+    "gabarito": "D",
+    "comentario": "O colesterol se intercala entre os fosfolipídios, reduzindo a fluidez em temperaturas altas e evitando o endurecimento em temperaturas baixas, o que estabiliza a membrana.",
+    "fundamento": "Citologia: membrana plasmática. Composição da membrana.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1005,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O glicocálix, presente na superfície externa de muitas células animais, é formado por",
+    "alternativas": {
+      "A": "celulose e lignina que dão rigidez à célula.",
+      "B": "carboidratos associados a proteínas e lipídios da membrana, relacionados ao reconhecimento e à proteção celular.",
+      "C": "apenas fosfolipídios da camada interna.",
+      "D": "DNA ligado a histonas.",
+      "E": "proteínas do citoesqueleto."
+    },
+    "gabarito": "B",
+    "comentario": "O glicocálix é uma cobertura de glicoproteínas e glicolipídios. Participa do reconhecimento entre células, da adesão e da proteção contra agressões químicas e físicas.",
+    "fundamento": "Citologia: membrana plasmática. Glicocálix.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1006,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A difusão simples através da membrana plasmática caracteriza-se por",
+    "alternativas": {
+      "A": "ocorrer contra o gradiente de concentração, com gasto de ATP.",
+      "B": "ocorrer a favor do gradiente de concentração, sem gasto de ATP e sem auxílio de proteínas.",
+      "C": "depender sempre de proteínas carreadoras.",
+      "D": "ocorrer somente com íons.",
+      "E": "exigir vesículas para o transporte."
+    },
+    "gabarito": "B",
+    "comentario": "Na difusão simples, a substância passa diretamente pela bicamada, a favor do gradiente, sem ATP. É o caso de O₂, CO₂ e moléculas pequenas apolares.",
+    "fundamento": "Citologia: membrana plasmática. Transporte passivo.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1007,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Osmose é a passagem de",
+    "alternativas": {
+      "A": "soluto através da membrana, do meio mais concentrado para o menos concentrado.",
+      "B": "água através de uma membrana semipermeável, do meio menos concentrado em soluto para o mais concentrado.",
+      "C": "água, do meio mais concentrado em soluto para o menos concentrado.",
+      "D": "soluto, com gasto de ATP, contra o gradiente.",
+      "E": "partículas sólidas englobadas por pseudópodes."
+    },
+    "gabarito": "B",
+    "comentario": "Na osmose, a água (solvente) se desloca do meio hipotônico (menos soluto) para o hipertônico (mais soluto).",
+    "fundamento": "Citologia: membrana plasmática. Osmose.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1008,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Ao colocar hemácias em água destilada (meio hipotônico), observa-se que elas",
+    "alternativas": {
+      "A": "perdem água e murcham (crenação).",
+      "B": "mantêm o mesmo volume.",
+      "C": "absorvem água por osmose, incham e podem se romper (hemólise).",
+      "D": "expulsam todos os íons por transporte ativo.",
+      "E": "dividem-se por mitose."
+    },
+    "gabarito": "C",
+    "comentario": "Água destilada é hipotônica em relação ao interior da hemácia. A água entra por osmose, a célula incha e, como não tem parede, pode estourar.",
+    "fundamento": "Citologia: membrana plasmática. Osmose em células animais.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1009,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Quando uma célula vegetal é colocada em solução hipertônica, ocorre",
+    "alternativas": {
+      "A": "turgescência: a célula fica túrgida.",
+      "B": "hemólise: a célula se rompe.",
+      "C": "fagocitose da solução.",
+      "D": "plasmólise: a membrana se descola da parede pela perda de água do vacúolo.",
+      "E": "aumento do volume celular até o rompimento da parede."
+    },
+    "gabarito": "D",
+    "comentario": "Em meio hipertônico a célula perde água para o meio, o vacúolo diminui e a membrana plasmática se retrai, descolando-se da parede celular (plasmólise).",
+    "fundamento": "Citologia: membrana plasmática. Osmose em células vegetais.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1010,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A bomba de sódio e potássio é um exemplo de transporte",
+    "alternativas": {
+      "A": "passivo, a favor do gradiente, sem ATP.",
+      "B": "ativo, que usa ATP para levar 3 Na⁺ para fora e 2 K⁺ para dentro da célula.",
+      "C": "por difusão simples de íons pela bicamada.",
+      "D": "por osmose de íons.",
+      "E": "por fagocitose de íons."
+    },
+    "gabarito": "B",
+    "comentario": "A bomba Na⁺/K⁺ é uma proteína transportadora que, gastando ATP, transporta 3 íons Na⁺ para fora e 2 íons K⁺ para dentro, contra seus gradientes.",
+    "fundamento": "Citologia: membrana plasmática. Transporte ativo.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1011,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Na difusão facilitada, a passagem de substâncias pela membrana",
+    "alternativas": {
+      "A": "ocorre contra o gradiente, com gasto de ATP.",
+      "B": "ocorre apenas por dissolução na camada lipídica.",
+      "C": "depende de vesículas de endocitose.",
+      "D": "ocorre somente com moléculas apolares.",
+      "E": "ocorre a favor do gradiente, com auxílio de proteínas (carreadoras ou canais) e sem gasto de ATP."
+    },
+    "gabarito": "E",
+    "comentario": "A difusão facilitada é um transporte passivo mediado por proteínas (permeases ou canais), a favor do gradiente, usado por glicose, aminoácidos e íons.",
+    "fundamento": "Citologia: membrana plasmática. Transporte passivo.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1012,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma célula do sistema imunológico engloba uma bactéria emitindo pseudópodes. Esse processo é chamado de",
+    "alternativas": {
+      "A": "pinocitose, que englobaria só líquidos.",
+      "B": "exocitose.",
+      "C": "osmose.",
+      "D": "difusão facilitada.",
+      "E": "fagocitose, um tipo de endocitose."
+    },
+    "gabarito": "E",
+    "comentario": "Fagocitose é o englobamento de partículas sólidas (como bactérias) por pseudópodes, formando o fagossomo. A pinocitose engloba líquidos e partículas muito pequenas.",
+    "fundamento": "Citologia: membrana plasmática. Endocitose.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1013,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A exocitose consiste em",
+    "alternativas": {
+      "A": "vesículas que se fundem à membrana plasmática, liberando seu conteúdo para o meio extracelular.",
+      "B": "entrada de partículas por invaginação da membrana.",
+      "C": "passagem de água por proteínas canais.",
+      "D": "difusão de gases através da bicamada.",
+      "E": "destruição de organelas velhas."
+    },
+    "gabarito": "A",
+    "comentario": "Na exocitose, vesículas (como as de secreção do Golgi) se fundem à membrana e eliminam o conteúdo para fora, como na secreção de hormônios e enzimas.",
+    "fundamento": "Citologia: membrana plasmática. Exocitose.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1014,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A membrana plasmática é dita de permeabilidade seletiva porque",
+    "alternativas": {
+      "A": "permite a passagem de todas as substâncias livremente.",
+      "B": "não permite a passagem de nenhuma substância.",
+      "C": "só permite a passagem de água.",
+      "D": "controla quais substâncias entram e saem, permitindo a passagem de umas com facilidade e de outras apenas com auxílio de proteínas.",
+      "E": "só permite a passagem de proteínas."
+    },
+    "gabarito": "D",
+    "comentario": "Gases e moléculas apolares atravessam facilmente; íons e moléculas polares maiores, como a glicose, dependem de proteínas. Assim a célula mantém seu meio interno.",
+    "fundamento": "Citologia: membrana plasmática. Permeabilidade seletiva.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1015,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Os desmossomos são especializações da membrana plasmática cuja função é",
+    "alternativas": {
+      "A": "permitir a comunicação direta entre os citoplasmas.",
+      "B": "produzir energia.",
+      "C": "sintetizar proteínas.",
+      "D": "digerir partículas.",
+      "E": "manter células unidas, conferindo resistência mecânica aos tecidos."
+    },
+    "gabarito": "E",
+    "comentario": "Os desmossomos são junções de adesão que prendem células vizinhas, comuns em tecidos sujeitos a atrito, como a epiderme.",
+    "fundamento": "Citologia: membrana plasmática. Junções celulares.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1016,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em uma célula vegetal, a parede celular, formada principalmente por celulose, está localizada",
+    "alternativas": {
+      "A": "externamente à membrana plasmática, conferindo sustentação e proteção.",
+      "B": "internamente ao núcleo.",
+      "C": "no interior do vacúolo.",
+      "D": "entre as cristas mitocondriais.",
+      "E": "no interior do cloroplasto."
+    },
+    "gabarito": "A",
+    "comentario": "A parede celulósica envolve a membrana plasmática. Ela é permeável à água e solutos, e a seletividade fica por conta da membrana.",
+    "fundamento": "Citologia: membrana plasmática. Parede celular × membrana.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1017,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em relação às proteínas da membrana, é correto afirmar que as proteínas integrais",
+    "alternativas": {
+      "A": "ficam apenas dissolvidas no citoplasma.",
+      "B": "atravessam total ou parcialmente a bicamada lipídica e podem formar canais ou carreadores.",
+      "C": "localizam-se somente no núcleo.",
+      "D": "não têm função.",
+      "E": "são formadas por celulose."
+    },
+    "gabarito": "B",
+    "comentario": "Proteínas integrais estão embutidas na bicamada (algumas a atravessam, as transmembranas). As periféricas ficam apenas associadas à superfície.",
+    "fundamento": "Citologia: membrana plasmática. Proteínas de membrana.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1018,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A entrada de glicose em hemácias, a favor do gradiente de concentração e com auxílio de proteínas transportadoras, ocorre por",
+    "alternativas": {
+      "A": "transporte ativo primário.",
+      "B": "difusão facilitada.",
+      "C": "difusão simples.",
+      "D": "fagocitose.",
+      "E": "exocitose."
+    },
+    "gabarito": "B",
+    "comentario": "A glicose é polar e não atravessa a bicamada. Nas hemácias entra por difusão facilitada, mediada por transportadores da família GLUT, sem gasto de ATP.",
+    "fundamento": "Citologia: membrana plasmática. Difusão facilitada.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1019,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma célula vegetal, colocada em água pura, ganha água por osmose e fica túrgida, mas não se rompe. Isso ocorre porque",
+    "alternativas": {
+      "A": "a parede celular resiste à expansão e a pressão de turgor equilibra a tendência de entrada de água.",
+      "B": "a célula vegetal não possui membrana plasmática.",
+      "C": "o vacúolo bombeia água para fora por transporte ativo.",
+      "D": "a água da célula vegetal é isotônica ao meio.",
+      "E": "a célula vegetal produz hemoglobina."
+    },
+    "gabarito": "A",
+    "comentario": "A parede de celulose é rígida e resiste ao aumento de volume. A pressão de turgor equilibra a tendência de entrada de água, impedindo o rompimento (diferente da hemácia).",
+    "fundamento": "Citologia: membrana plasmática. Osmose e pressão de turgor.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1020,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Pedaços iguais de batata foram colocados em três soluções salinas. Após algumas horas, o pedaço da solução X perdeu massa e ficou flácido; o da Y manteve a massa; o da Z ganhou massa e ficou rígido. É correto afirmar que as soluções X, Y e Z são, em relação às células da batata, respectivamente,",
+    "alternativas": {
+      "A": "hipotônica, isotônica e hipertônica.",
+      "B": "isotônica, hipertônica e hipotônica.",
+      "C": "hipotônica, hipertônica e isotônica.",
+      "D": "hipertônica, isotônica e hipotônica.",
+      "E": "hipertônica, hipotônica e isotônica."
+    },
+    "gabarito": "D",
+    "comentario": "Perda de massa indica saída de água, então a solução X é mais concentrada (hipertônica). Massa mantida: isotônica (Y). Ganho de massa: entrada de água, solução Z hipotônica.",
+    "fundamento": "Citologia: membrana plasmática. Osmose experimental.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1021,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em um experimento, um inibidor foi aplicado à bomba de sódio e potássio de células animais. Espera-se que, ao longo do tempo, as células",
+    "alternativas": {
+      "A": "acumulem Na⁺ no interior, aumentem a pressão osmótica interna e tendam a inchar.",
+      "B": "percam todo o Na⁺ e murchem.",
+      "C": "passem a produzir mais ATP.",
+      "D": "mantenham os gradientes inalterados.",
+      "E": "deixem de ter membrana plasmática."
+    },
+    "gabarito": "A",
+    "comentario": "Com a bomba bloqueada, o Na⁺ que entra por difusão acumula-se, aumentando a concentração interna de solutos e atraindo água por osmose. A célula tende a inchar. Além disso, perde-se o potencial de membrana.",
+    "fundamento": "Citologia: membrana plasmática. Bomba de sódio e potássio.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1022,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "No epitélio intestinal, a glicose é absorvida junto com o Na⁺ por uma proteína simportadora. Esse processo é chamado de transporte ativo secundário porque",
+    "alternativas": {
+      "A": "usa diretamente a hidrólise de ATP pela proteína simportadora.",
+      "B": "ocorre sem nenhuma proteína.",
+      "C": "ocorre por osmose.",
+      "D": "ocorre por exocitose.",
+      "E": "usa o gradiente de Na⁺, mantido pela bomba Na⁺/K⁺ com ATP, para levar a glicose contra seu gradiente."
+    },
+    "gabarito": "E",
+    "comentario": "No transporte ativo secundário (cotransporte), a energia vem do gradiente de Na⁺ criado pela bomba Na⁺/K⁺. O gasto de ATP é indireto.",
+    "fundamento": "Citologia: membrana plasmática. Transporte ativo secundário.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1023,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Organismos que vivem em ambientes muito frios tendem a ter, em suas membranas, maior proporção de fosfolipídios com ácidos graxos insaturados. Isso se explica porque as cadeias insaturadas",
+    "alternativas": {
+      "A": "tornam a membrana impermeável à água.",
+      "B": "aumentam a rigidez da membrana.",
+      "C": "impedem a ação de proteínas.",
+      "D": "produzem ATP.",
+      "E": "aumentam a fluidez da membrana, evitando que ela se torne rígida em baixas temperaturas."
+    },
+    "gabarito": "E",
+    "comentario": "As duplas ligações causam dobras na cadeia e afastam os fosfolipídios, aumentando a fluidez. Em temperaturas baixas isso mantém a membrana funcional.",
+    "fundamento": "Citologia: membrana plasmática. Fluidez da membrana.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1024,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O soro fisiológico (NaCl a 0,9%) é usado em soluções injetáveis porque é",
+    "alternativas": {
+      "A": "hipotônico, para que as hemácias se rompam.",
+      "B": "isotônico em relação ao plasma e às hemácias, não causando troca líquida de água.",
+      "C": "hipertônico, para desidratar as células.",
+      "D": "uma solução de glicose pura.",
+      "E": "uma solução sem soluto."
+    },
+    "gabarito": "B",
+    "comentario": "Soluções isotônicas têm a mesma concentração de solutos que o meio interno. Assim, o volume das hemácias é preservado.",
+    "fundamento": "Citologia: membrana plasmática. Tonicidade.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1025,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "É correto afirmar sobre osmose e difusão que",
+    "alternativas": {
+      "A": "a osmose é um transporte ativo que consome ATP.",
+      "B": "a difusão só ocorre em células vivas.",
+      "C": "a osmose só ocorre em células vegetais.",
+      "D": "na difusão, o soluto vai do meio menos concentrado para o mais concentrado.",
+      "E": "a osmose é um caso particular de difusão: a da água através de membrana semipermeável."
+    },
+    "gabarito": "E",
+    "comentario": "Difusão é o deslocamento de partículas do local mais concentrado para o menos concentrado. A osmose é a difusão do solvente (água) através de membrana semipermeável, sem gasto de energia.",
+    "fundamento": "Citologia: membrana plasmática. Osmose × difusão.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1026,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um macrófago engloba uma bactéria por fagocitose. O destino do material englobado inclui",
+    "alternativas": {
+      "A": "a conversão imediata da bactéria em ATP, sem etapas.",
+      "B": "a fusão do fagossomo com lisossomos, formando um vacúolo digestivo onde as enzimas degradam a bactéria.",
+      "C": "a transferência da bactéria ao núcleo.",
+      "D": "a exocitose da bactéria íntegra.",
+      "E": "a síntese de DNA bacteriano pelo macrófago."
+    },
+    "gabarito": "B",
+    "comentario": "O fagossomo se funde a lisossomos, que lançam enzimas hidrolíticas, digerindo o material. Os resíduos podem ser eliminados por exocitose.",
+    "fundamento": "Citologia: membrana plasmática. Fagocitose e digestão intracelular.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1027,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Na hipercolesterolemia familiar, pessoas apresentam receptores de LDL defeituosos. Como o LDL entra normalmente nas células por endocitose mediada por receptor, a consequência é",
+    "alternativas": {
+      "A": "queda do colesterol no sangue.",
+      "B": "aumento da entrada de LDL nas células.",
+      "C": "acúmulo de LDL no sangue, elevando o colesterol plasmático.",
+      "D": "maior produção de glicogênio.",
+      "E": "parada da bomba de sódio e potássio."
+    },
+    "gabarito": "C",
+    "comentario": "Sem receptores funcionais, o LDL não é captado pelas células e se acumula no sangue. Isso favorece a formação de placas de gordura nas artérias.",
+    "fundamento": "Citologia: membrana plasmática. Endocitose mediada por receptor.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1028,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "As aquaporinas são proteínas de membrana que",
+    "alternativas": {
+      "A": "bombeiam água contra o gradiente com ATP.",
+      "B": "transportam apenas glicose.",
+      "C": "degradam lipídios.",
+      "D": "formam canais que facilitam a passagem de água, em transporte passivo.",
+      "E": "formam a parede celular."
+    },
+    "gabarito": "D",
+    "comentario": "As aquaporinas são canais seletivos para água, que aceleram a osmose. Não há gasto de ATP: o sentido do fluxo depende do gradiente osmótico.",
+    "fundamento": "Citologia: membrana plasmática. Canais proteicos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1029,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Duas soluções, A (0,3 mol/L de sacarose) e B (0,5 mol/L de sacarose), estão separadas por uma membrana permeável apenas à água. Nessa situação, a água",
+    "alternativas": {
+      "A": "passa de B para A.",
+      "B": "não se movimenta.",
+      "C": "passa de A para B, até se igualarem as concentrações.",
+      "D": "e a sacarose passam em direções opostas.",
+      "E": "passa de A para B, mas B fica mais diluído que A no final."
+    },
+    "gabarito": "C",
+    "comentario": "A água se desloca do meio menos concentrado (A) para o mais concentrado (B). A diluição de B e a concentração de A tendem ao equilíbrio.",
+    "fundamento": "Citologia: membrana plasmática. Osmose.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1030,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Considere duas soluções separadas por uma membrana semipermeável: uma com NaCl a 0,10 mol/L e outra com glicose a 0,15 mol/L. Sabendo que o NaCl se dissocia completamente em Na⁺ e Cl⁻, a água tenderá a se mover",
+    "alternativas": {
+      "A": "da solução de glicose para a de NaCl, pois o NaCl fornece 0,20 mol de partículas por litro.",
+      "B": "da solução de NaCl para a de glicose, pois 0,15 é maior que 0,10.",
+      "C": "em nenhum sentido, pois as soluções são isotônicas.",
+      "D": "da solução de NaCl para a de glicose, pois a glicose se dissocia.",
+      "E": "de modo indeterminado, pois não se pode comparar."
+    },
+    "gabarito": "A",
+    "comentario": "A osmose depende do número de partículas dissolvidas. NaCl a 0,10 mol/L gera 0,20 mol/L de partículas; a glicose não se dissocia e fica em 0,15. A solução de NaCl é mais concentrada em partículas, e a água vai da glicose para o NaCl.",
+    "fundamento": "Citologia: membrana plasmática. Pressão osmótica.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1031,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em um gráfico de velocidade de transporte em função da concentração externa de uma substância, a difusão simples apresenta crescimento aproximadamente linear, e a difusão facilitada tende a um platô. Esse platô se explica porque",
+    "alternativas": {
+      "A": "a substância deixa de atravessar a bicamada.",
+      "B": "o ATP se esgota.",
+      "C": "a membrana se rompe.",
+      "D": "o gradiente deixa de existir.",
+      "E": "o número de proteínas transportadoras é limitado e elas ficam saturadas."
+    },
+    "gabarito": "E",
+    "comentario": "Na difusão facilitada, a velocidade máxima é atingida quando todos os carreadores estão ocupados (saturação). Na difusão simples, a velocidade só depende do gradiente e da permeabilidade.",
+    "fundamento": "Citologia: membrana plasmática. Transporte mediado.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1032,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A fibrose cística está relacionada a um defeito em uma proteína de membrana (CFTR) que atua como canal de íons cloreto. Isso mostra que",
+    "alternativas": {
+      "A": "a membrana plasmática é formada somente por lipídios.",
+      "B": "os íons atravessam livremente a bicamada.",
+      "C": "o cloreto é transportado por fagocitose.",
+      "D": "não há relação entre proteínas de membrana e saúde.",
+      "E": "proteínas de membrana, como canais, participam do transporte de íons e seu defeito pode causar doenças."
+    },
+    "gabarito": "E",
+    "comentario": "O CFTR regula a passagem de Cl⁻ e, indiretamente, da água, nas secreções. Seu defeito torna o muco espesso, afetando pulmões e pâncreas.",
+    "fundamento": "Citologia: membrana plasmática. Proteínas canal e doenças.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1033,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "As junções comunicantes (tipo gap), formadas por proteínas chamadas conexinas, permitem",
+    "alternativas": {
+      "A": "a vedação completa do espaço entre as células.",
+      "B": "a ancoragem de filamentos de queratina.",
+      "C": "a digestão de partículas.",
+      "D": "a passagem direta de íons e pequenas moléculas entre o citoplasma de células vizinhas, como no tecido muscular cardíaco.",
+      "E": "a síntese de proteínas."
+    },
+    "gabarito": "D",
+    "comentario": "As junções comunicantes formam canais entre células adjacentes, sincronizando, por exemplo, a contração das células cardíacas. As oclusivas vedam o espaço intercelular; os desmossomos aderem.",
+    "fundamento": "Citologia: membrana plasmática. Junções celulares.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1034,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Hemácias foram colocadas em três tubos: no tubo 1 (NaCl 0,9%) mantiveram o volume; no tubo 2 (NaCl 0,2%) incharam e romperam; no tubo 3 (NaCl 3%) murcharam, com a membrana enrugada. A interpretação correta é:",
+    "alternativas": {
+      "A": "tubo 1 hipertônico; tubo 2 isotônico; tubo 3 hipotônico.",
+      "B": "tubo 1 hipotônico; tubo 2 hipertônico; tubo 3 isotônico.",
+      "C": "os três tubos são isotônicos.",
+      "D": "tubo 1 hipotônico; tubo 2 isotônico; tubo 3 hipertônico.",
+      "E": "tubo 1 isotônico; tubo 2 hipotônico (hemólise); tubo 3 hipertônico (crenação)."
+    },
+    "gabarito": "E",
+    "comentario": "Em 0,9% não há troca líquida (isotônico). Em 0,2%, a água entra e a célula rompe (hemólise): hipotônico. Em 3%, a água sai e a célula murcha (crenação): hipertônico.",
+    "fundamento": "Citologia: membrana plasmática. Tonicidade e hemácias.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1035,
+    "disciplina": "Biologia",
+    "assunto": "Membrana plasmática e transportes celulares",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Assinale a alternativa correta sobre a composição lipídica das membranas biológicas.",
+    "alternativas": {
+      "A": "Os fosfolipídios são formados por glicerol e três ácidos graxos, sem fosfato.",
+      "B": "O colesterol é abundante na parede celular de bactérias.",
+      "C": "Os fosfolipídios possuem glicerol, dois ácidos graxos e um grupo fosfato, e o colesterol é componente de membranas de células animais.",
+      "D": "A membrana é formada somente por proteínas.",
+      "E": "O colesterol está ausente de todas as células animais."
+    },
+    "gabarito": "C",
+    "comentario": "Fosfolipídio = glicerol + 2 ácidos graxos + fosfato (com grupo polar). O colesterol é típico de membranas animais. Triglicerídeos (3 ácidos graxos) são reserva de energia, não formam bicamada.",
+    "fundamento": "Citologia: membrana plasmática. Lipídios de membrana.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1036,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O citoplasma de uma célula eucariótica é constituído por",
+    "alternativas": {
+      "A": "hialoplasma (citosol), organelas e citoesqueleto.",
+      "B": "somente organelas membranosas.",
+      "C": "apenas núcleo e nucléolo.",
+      "D": "membrana plasmática e parede celular.",
+      "E": "somente água."
+    },
+    "gabarito": "A",
+    "comentario": "O citoplasma é a região entre a membrana plasmática e o núcleo: citosol (parte fluida), organelas e rede de filamentos do citoesqueleto.",
+    "fundamento": "Citologia: citoplasma e organelas. Citoplasma.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1037,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Os ribossomos são estruturas responsáveis pela síntese de proteínas. É correto afirmar que eles",
+    "alternativas": {
+      "A": "são formados por RNA ribossômico e proteínas, não possuem membrana e estão presentes em procariotos e eucariotos.",
+      "B": "são envolvidos por membrana dupla.",
+      "C": "só existem em células vegetais.",
+      "D": "são formados por DNA e lipídios.",
+      "E": "produzem ATP."
+    },
+    "gabarito": "A",
+    "comentario": "Ribossomos são formados por rRNA e proteínas, sem membrana, e traduzem o mRNA em cadeias polipeptídicas. Podem estar livres ou aderidos ao retículo.",
+    "fundamento": "Citologia: citoplasma e organelas. Ribossomos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1038,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O retículo endoplasmático rugoso (RER) é assim chamado porque",
+    "alternativas": {
+      "A": "tem espinhos de celulose.",
+      "B": "armazena DNA.",
+      "C": "produz lipídios e esteroides.",
+      "D": "possui ribossomos aderidos à sua face externa e atua na síntese e no transporte de proteínas.",
+      "E": "contém clorofila."
+    },
+    "gabarito": "D",
+    "comentario": "Os ribossomos aderidos dão o aspecto rugoso. O RER sintetiza proteínas destinadas à secreção, às membranas e aos lisossomos.",
+    "fundamento": "Citologia: citoplasma e organelas. Retículo endoplasmático.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1039,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O retículo endoplasmático liso (REL) está relacionado a funções como",
+    "alternativas": {
+      "A": "síntese de lipídios e esteroides e detoxificação de substâncias.",
+      "B": "síntese de proteínas para secreção.",
+      "C": "respiração celular.",
+      "D": "fotossíntese.",
+      "E": "divisão celular."
+    },
+    "gabarito": "A",
+    "comentario": "O REL não tem ribossomos. Produz fosfolipídios e hormônios esteroides e, nas células do fígado, participa da detoxificação de drogas e álcool.",
+    "fundamento": "Citologia: citoplasma e organelas. Retículo endoplasmático.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1040,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O complexo golgiense tem como principais funções",
+    "alternativas": {
+      "A": "modificar, empacotar e direcionar proteínas e lipídios, formando vesículas de secreção e lisossomos.",
+      "B": "realizar a fotossíntese.",
+      "C": "produzir ATP.",
+      "D": "armazenar o material genético.",
+      "E": "sintetizar celulose no núcleo."
+    },
+    "gabarito": "A",
+    "comentario": "O Golgi recebe produtos do retículo, completa sua modificação (como a glicosilação), embala-os em vesículas e os envia à membrana, ao meio externo ou aos lisossomos.",
+    "fundamento": "Citologia: citoplasma e organelas. Complexo golgiense.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1041,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Os lisossomos contêm enzimas hidrolíticas e atuam na",
+    "alternativas": {
+      "A": "síntese de proteínas.",
+      "B": "produção de energia.",
+      "C": "fotossíntese.",
+      "D": "digestão intracelular de partículas e de organelas desgastadas.",
+      "E": "formação da parede celular."
+    },
+    "gabarito": "D",
+    "comentario": "Os lisossomos são vesículas com enzimas ácidas, que degradam material englobado (heterofagia) e componentes da própria célula (autofagia).",
+    "fundamento": "Citologia: citoplasma e organelas. Lisossomos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1042,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A mitocôndria é a organela responsável pela",
+    "alternativas": {
+      "A": "síntese de proteínas.",
+      "B": "fotossíntese.",
+      "C": "respiração celular aeróbica, com produção da maior parte do ATP.",
+      "D": "digestão intracelular.",
+      "E": "síntese de lipídios."
+    },
+    "gabarito": "C",
+    "comentario": "Nas mitocôndrias ocorrem o ciclo de Krebs (matriz) e a cadeia respiratória (cristas), nas quais o oxigênio é consumido e o ATP é produzido em grande quantidade.",
+    "fundamento": "Citologia: citoplasma e organelas. Mitocôndrias.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1043,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Os cloroplastos, presentes em células de plantas e algas, realizam",
+    "alternativas": {
+      "A": "a respiração aeróbica.",
+      "B": "a digestão celular.",
+      "C": "a síntese de lipídios.",
+      "D": "o armazenamento de DNA em um núcleo próprio.",
+      "E": "a fotossíntese, em estruturas membranosas chamadas tilacoides, que contêm clorofila."
+    },
+    "gabarito": "E",
+    "comentario": "Os tilacoides, empilhados em grana, contêm clorofila e realizam a fase luminosa. O estroma abriga o ciclo de Calvin.",
+    "fundamento": "Citologia: citoplasma e organelas. Cloroplastos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1044,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Os peroxissomos possuem a enzima catalase, cuja função é",
+    "alternativas": {
+      "A": "produzir ATP.",
+      "B": "decompor o peróxido de hidrogênio (H₂O₂), substância tóxica produzida no metabolismo.",
+      "C": "sintetizar proteínas.",
+      "D": "armazenar DNA.",
+      "E": "realizar a fotossíntese."
+    },
+    "gabarito": "B",
+    "comentario": "A catalase converte 2 H₂O₂ em 2 H₂O + O₂, protegendo a célula. Os peroxissomos também oxidam ácidos graxos.",
+    "fundamento": "Citologia: citoplasma e organelas. Peroxissomos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1045,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Os centríolos participam",
+    "alternativas": {
+      "A": "da síntese de proteínas.",
+      "B": "da fotossíntese.",
+      "C": "da digestão celular.",
+      "D": "da respiração aeróbica.",
+      "E": "da formação do fuso mitótico e da base de cílios e flagelos."
+    },
+    "gabarito": "E",
+    "comentario": "Os centríolos, estruturas formadas por microtúbulos, organizam o centrossomo e originam os corpúsculos basais de cílios e flagelos. Não existem nas plantas com flores.",
+    "fundamento": "Citologia: citoplasma e organelas. Centríolos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1046,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O vacúolo central das células vegetais maduras desempenha, entre outras, a função de",
+    "alternativas": {
+      "A": "produzir energia.",
+      "B": "sintetizar proteínas.",
+      "C": "dividir a célula.",
+      "D": "armazenar água e substâncias, mantendo a pressão de turgor.",
+      "E": "armazenar o DNA."
+    },
+    "gabarito": "D",
+    "comentario": "O vacúolo pode ocupar grande parte da célula e armazena água, íons e pigmentos. Sua pressão sobre a parede mantém a célula túrgida.",
+    "fundamento": "Citologia: citoplasma e organelas. Vacúolos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1047,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O citoesqueleto é formado por uma rede de filamentos proteicos, entre os quais estão",
+    "alternativas": {
+      "A": "microtúbulos, filamentos de actina e filamentos intermediários.",
+      "B": "apenas celulose.",
+      "C": "apenas lipídios.",
+      "D": "apenas DNA.",
+      "E": "apenas carboidratos."
+    },
+    "gabarito": "A",
+    "comentario": "O citoesqueleto dá forma, sustentação e permite movimentos e transporte intracelulares. É formado por microtúbulos (tubulina), microfilamentos (actina) e filamentos intermediários.",
+    "fundamento": "Citologia: citoplasma e organelas. Citoesqueleto.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1048,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Os cílios e flagelos eucarióticos apresentam, em seu interior, a organização",
+    "alternativas": {
+      "A": "apenas 1 microtúbulo.",
+      "B": "filamentos de celulose.",
+      "C": "membrana dupla.",
+      "D": "9 pares de microtúbulos periféricos e 1 par central (9 + 2).",
+      "E": "ribossomos."
+    },
+    "gabarito": "D",
+    "comentario": "O axonema dos cílios e flagelos tem 9 pares de microtúbulos periféricos e 2 centrais, com proteínas motoras (dineína) que promovem o batimento.",
+    "fundamento": "Citologia: citoplasma e organelas. Cílios e flagelos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1049,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O movimento de circulação do citoplasma observado em células vegetais, como nas folhas de elódea, é chamado de",
+    "alternativas": {
+      "A": "ciclose.",
+      "B": "osmose.",
+      "C": "fagocitose.",
+      "D": "plasmólise.",
+      "E": "mitose."
+    },
+    "gabarito": "A",
+    "comentario": "A ciclose distribui nutrientes e organelas, e depende do citoesqueleto.",
+    "fundamento": "Citologia: citoplasma e organelas. Citoplasma.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1050,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A principal diferença entre células procarióticas e eucarióticas quanto ao citoplasma é que, nas procarióticas,",
+    "alternativas": {
+      "A": "há mitocôndrias e cloroplastos.",
+      "B": "há retículo e Golgi.",
+      "C": "há núcleo organizado.",
+      "D": "há lisossomos.",
+      "E": "não há organelas delimitadas por membrana, apenas ribossomos."
+    },
+    "gabarito": "E",
+    "comentario": "Procariontes (bactérias) não possuem organelas membranosas nem núcleo organizado; o material genético fica no nucleoide. Têm ribossomos e, às vezes, estruturas de membrana próprias.",
+    "fundamento": "Citologia: citoplasma e organelas. Procariontes × eucariontes.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1051,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em uma célula glandular que secreta enzimas digestivas, o caminho percorrido pela enzima, desde sua síntese até a saída da célula, é:",
+    "alternativas": {
+      "A": "complexo golgiense → mitocôndria → núcleo.",
+      "B": "núcleo → lisossomo → cloroplasto.",
+      "C": "peroxissomo → núcleo → exocitose.",
+      "D": "vacúolo → retículo liso → núcleo.",
+      "E": "retículo endoplasmático rugoso → complexo golgiense → vesículas de secreção → exocitose."
+    },
+    "gabarito": "E",
+    "comentario": "As proteínas de secreção são sintetizadas no RER, enviadas ao Golgi para o acabamento e empacotadas em vesículas que se fundem à membrana (exocitose).",
+    "fundamento": "Citologia: citoplasma e organelas. Via secretora.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1052,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "De acordo com a teoria endossimbiótica, mitocôndrias e cloroplastos originaram-se de",
+    "alternativas": {
+      "A": "vírus que infectaram bactérias.",
+      "B": "procariontes que passaram a viver dentro de células maiores, em associação benéfica.",
+      "C": "vesículas do retículo endoplasmático.",
+      "D": "lisossomos.",
+      "E": "fusão do núcleo com o Golgi."
+    },
+    "gabarito": "B",
+    "comentario": "Lynn Margulis propôs que bactérias aeróbicas deram origem às mitocôndrias, e cianobactérias, aos cloroplastos. Os indícios incluem DNA próprio, membrana dupla e ribossomos semelhantes aos bacterianos.",
+    "fundamento": "Citologia: citoplasma e organelas. Teoria endossimbiótica.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1053,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Células musculares apresentam grande quantidade de mitocôndrias, enquanto células que secretam muitas proteínas têm retículo rugoso e Golgi bem desenvolvidos. Isso ilustra que",
+    "alternativas": {
+      "A": "a quantidade de organelas está relacionada à função da célula.",
+      "B": "todas as células têm exatamente as mesmas organelas.",
+      "C": "as organelas não têm função.",
+      "D": "só as células musculares têm organelas.",
+      "E": "só as células glandulares têm ribossomos."
+    },
+    "gabarito": "A",
+    "comentario": "As células musculares têm alta demanda de ATP, e as glandulares têm alta síntese de proteínas, o que se reflete na quantidade de cada organela.",
+    "fundamento": "Citologia: citoplasma e organelas. Relação entre estrutura e função.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1054,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em experimento clássico, células do pâncreas foram expostas a aminoácido radioativo (leucina marcada) por curto tempo. Acompanhando a radioatividade, ela foi detectada, sucessivamente, em:",
+    "alternativas": {
+      "A": "retículo endoplasmático rugoso, complexo golgiense e vesículas de secreção.",
+      "B": "núcleo, mitocôndria e vacúolo.",
+      "C": "lisossomo, cloroplasto e RER.",
+      "D": "vesículas de secreção, REL e núcleo.",
+      "E": "peroxissomo, Golgi e centríolo."
+    },
+    "gabarito": "A",
+    "comentario": "As proteínas de secreção são sintetizadas no RER, seguem ao Golgi e são empacotadas em vesículas de secreção (experimentos de George Palade).",
+    "fundamento": "Citologia: citoplasma e organelas. Via secretora.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1055,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Doenças de depósito lisossômico, como a doença de Tay-Sachs, ocorrem porque",
+    "alternativas": {
+      "A": "falta uma enzima lisossômica específica e o substrato não digerido se acumula nas células.",
+      "B": "os lisossomos produzem enzimas em excesso.",
+      "C": "os lisossomos se transformam em mitocôndrias.",
+      "D": "o núcleo deixa de existir.",
+      "E": "falta de ribossomos."
+    },
+    "gabarito": "A",
+    "comentario": "Na deficiência de uma hidrolase lisossômica, a molécula que ela degradaria se acumula, danificando principalmente os neurônios, como na Tay-Sachs.",
+    "fundamento": "Citologia: citoplasma e organelas. Lisossomos e doenças.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1056,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Pessoas que utilizam por muito tempo certos medicamentos, como barbitúricos, desenvolvem maior tolerância a eles. Uma explicação é que, nas células do fígado, ocorre",
+    "alternativas": {
+      "A": "redução do número de ribossomos.",
+      "B": "aumento do número de cloroplastos.",
+      "C": "desaparecimento do REL.",
+      "D": "proliferação do retículo endoplasmático liso, que aumenta a capacidade de detoxificação.",
+      "E": "formação de núcleo adicional."
+    },
+    "gabarito": "D",
+    "comentario": "Enzimas de detoxificação ficam no REL. O uso prolongado induz seu crescimento, aumentando a metabolização da droga (tolerância).",
+    "fundamento": "Citologia: citoplasma e organelas. Retículo endoplasmático liso.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1057,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "No espermatozoide humano, o acrossomo, que contém enzimas para penetrar no óvulo, é derivado do",
+    "alternativas": {
+      "A": "complexo golgiense.",
+      "B": "retículo endoplasmático liso.",
+      "C": "núcleo.",
+      "D": "centríolo.",
+      "E": "peroxissomo."
+    },
+    "gabarito": "A",
+    "comentario": "O acrossomo é uma grande vesícula originada do Golgi e funciona como um lisossomo modificado. As mitocôndrias ficam na peça intermediária, produzindo energia para o flagelo.",
+    "fundamento": "Citologia: citoplasma e organelas. Complexo golgiense.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1058,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Na síndrome de Kartagener, há defeito na proteína dineína dos cílios, o que provoca infecções respiratórias de repetição e infertilidade masculina. Isso ocorre porque",
+    "alternativas": {
+      "A": "os cílios deixam de ter membrana.",
+      "B": "há excesso de mitocôndrias.",
+      "C": "há falta de ribossomos.",
+      "D": "a dineína promove o batimento de cílios e flagelos, e sua falha prejudica o movimento do muco e dos espermatozoides.",
+      "E": "há formação de parede celular."
+    },
+    "gabarito": "D",
+    "comentario": "A dineína é uma proteína motora que faz os microtúbulos deslizarem entre si e geram o movimento. Sem ela, os cílios traqueais não limpam o muco, e os flagelos dos espermatozoides ficam imóveis.",
+    "fundamento": "Citologia: citoplasma e organelas. Cílios e flagelos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1059,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A mitocôndria possui DNA próprio, circular, e ribossomos semelhantes aos de bactérias. A herança de seu DNA, em humanos, é predominantemente",
+    "alternativas": {
+      "A": "materna, pois as mitocôndrias do zigoto vêm quase todas do óvulo.",
+      "B": "paterna, pois o espermatozoide transmite todas as mitocôndrias.",
+      "C": "igual para pai e mãe.",
+      "D": "inexistente.",
+      "E": "ligada ao cromossomo Y."
+    },
+    "gabarito": "A",
+    "comentario": "Na fecundação, as mitocôndrias do espermatozoide são, em geral, eliminadas. Por isso o DNA mitocondrial é herdado da mãe.",
+    "fundamento": "Citologia: citoplasma e organelas. DNA mitocondrial.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1060,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A colchicina, droga que impede a polimerização da tubulina, é usada em laboratório para bloquear células em divisão. O efeito se deve ao fato de ela",
+    "alternativas": {
+      "A": "destruir o DNA.",
+      "B": "bloquear a síntese de lipídios.",
+      "C": "impedir a formação dos lisossomos.",
+      "D": "impedir a formação do fuso mitótico, formado por microtúbulos.",
+      "E": "aumentar a atividade das mitocôndrias."
+    },
+    "gabarito": "D",
+    "comentario": "Sem microtúbulos, o fuso não se forma e os cromossomos não são separados, bloqueando a célula em metáfase. Por isso a colchicina é usada em cariótipos.",
+    "fundamento": "Citologia: citoplasma e organelas. Citoesqueleto e divisão.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1061,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em células animais, a citocalasina impede a polimerização da actina, bloqueando a citocinese. Isso ocorre porque, nessas células, a divisão do citoplasma depende",
+    "alternativas": {
+      "A": "da formação de parede celular.",
+      "B": "da fotossíntese.",
+      "C": "do anel contrátil de filamentos de actina, que estrangula a célula.",
+      "D": "da digestão celular.",
+      "E": "da difusão de água."
+    },
+    "gabarito": "C",
+    "comentario": "Na citocinese animal, um anel de actina e miosina se contrai sob a membrana, formando o sulco de clivagem. Na célula vegetal, forma-se a placa celular.",
+    "fundamento": "Citologia: citoplasma e organelas. Citocinese.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1062,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Peroxissomos e lisossomos são organelas delimitadas por uma membrana, mas diferem porque",
+    "alternativas": {
+      "A": "os peroxissomos têm oxidases e catalase, e os lisossomos têm hidrolases ácidas.",
+      "B": "os lisossomos têm clorofila, e os peroxissomos, DNA.",
+      "C": "ambos produzem ATP.",
+      "D": "os peroxissomos têm duas membranas, e os lisossomos, três.",
+      "E": "ambos são exclusivos de vegetais."
+    },
+    "gabarito": "A",
+    "comentario": "Peroxissomos: oxidação de substratos (formando H₂O₂) e catalase. Lisossomos: digestão com hidrolases em pH ácido (~5).",
+    "fundamento": "Citologia: citoplasma e organelas. Peroxissomos × lisossomos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1063,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Os antibióticos como a estreptomicina atuam sobre os ribossomos 70S de bactérias, sem afetar os ribossomos 80S do citoplasma humano. Entretanto, podem ter efeitos tóxicos, porque",
+    "alternativas": {
+      "A": "as mitocôndrias humanas têm ribossomos semelhantes aos de bactérias.",
+      "B": "as células humanas não têm ribossomos.",
+      "C": "os ribossomos 80S são iguais aos 70S.",
+      "D": "as bactérias vivem no núcleo.",
+      "E": "os antibióticos agem sobre a membrana nuclear."
+    },
+    "gabarito": "A",
+    "comentario": "A origem endossimbiótica das mitocôndrias explica os ribossomos do tipo bacteriano. Os antibióticos que bloqueiam o ribossomo bacteriano podem interferir na síntese de proteínas mitocondriais.",
+    "fundamento": "Citologia: citoplasma e organelas. Ribossomos e endossimbiose.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1064,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Na fotossíntese, as reações dependentes de luz e o ciclo de Calvin ocorrem, respectivamente,",
+    "alternativas": {
+      "A": "no estroma e nos tilacoides.",
+      "B": "nos tilacoides e no estroma do cloroplasto.",
+      "C": "na matriz mitocondrial e nas cristas.",
+      "D": "no citosol e no vacúolo.",
+      "E": "no núcleo e no nucléolo."
+    },
+    "gabarito": "B",
+    "comentario": "A fase luminosa depende de clorofila e cadeia transportadora dos tilacoides, gerando ATP e NADPH. O ciclo de Calvin, no estroma, usa esses produtos para fixar o CO₂.",
+    "fundamento": "Citologia: citoplasma e organelas. Cloroplastos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1065,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A autofagia e a heterofagia são processos de digestão intracelular. A diferença é que",
+    "alternativas": {
+      "A": "a autofagia digere material externo, e a heterofagia, partes da célula.",
+      "B": "na autofagia, a célula digere partes de si mesma, e na heterofagia digere material captado do meio externo.",
+      "C": "ambas ocorrem no núcleo.",
+      "D": "a autofagia usa clorofila.",
+      "E": "a heterofagia ocorre sem lisossomos."
+    },
+    "gabarito": "B",
+    "comentario": "Na autofagia, organelas velhas são envoltas por membrana e digeridas pelos lisossomos. Na heterofagia, o material externo entra por endocitose e é digerido no vacúolo digestivo.",
+    "fundamento": "Citologia: citoplasma e organelas. Digestão intracelular.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1066,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "As células das glândulas adrenais e dos testículos, que produzem hormônios esteroides, apresentam desenvolvimento acentuado de",
+    "alternativas": {
+      "A": "retículo endoplasmático liso.",
+      "B": "retículo endoplasmático rugoso.",
+      "C": "cloroplastos.",
+      "D": "parede celular.",
+      "E": "vacúolos de suco celular."
+    },
+    "gabarito": "A",
+    "comentario": "Os esteroides são lipídios, e o REL contém enzimas para sua síntese a partir do colesterol.",
+    "fundamento": "Citologia: citoplasma e organelas. Retículo endoplasmático liso.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1067,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Cada centríolo é formado por nove trios de microtúbulos, organização descrita como 9 + 0. Já o axonema de um flagelo tem 9 pares de microtúbulos periféricos e 2 centrais (9 + 2). Isso mostra que",
+    "alternativas": {
+      "A": "centríolos e flagelos têm exatamente a mesma estrutura.",
+      "B": "os centríolos não têm microtúbulos.",
+      "C": "os flagelos não têm microtúbulos.",
+      "D": "os centríolos são formados por celulose.",
+      "E": "centríolos e corpúsculos basais têm arranjo diferente do axonema, apesar de ambos serem formados por microtúbulos."
+    },
+    "gabarito": "E",
+    "comentario": "Centríolos e corpúsculos basais têm 9 trios periféricos (9×3, sem par central). O axonema tem 9 duplas e um par central. Ambos são microtúbulos de tubulina.",
+    "fundamento": "Citologia: citoplasma e organelas. Centríolos e flagelos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1068,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um protozoário de água doce, como o paramécio, possui vacúolo contrátil que bombeia água periodicamente para fora. Esse mecanismo é necessário porque",
+    "alternativas": {
+      "A": "o citoplasma é hipertônico em relação ao meio, e a entrada de água por osmose levaria ao rompimento da célula.",
+      "B": "o meio é hipertônico e a célula perde água.",
+      "C": "o paramécio não tem membrana.",
+      "D": "a água entra por fagocitose.",
+      "E": "a célula produz água na fotossíntese."
+    },
+    "gabarito": "A",
+    "comentario": "Em água doce, hipotônica, a água entra continuamente por osmose. O vacúolo contrátil a elimina com gasto de energia. Em protozoários marinhos, esse vacúolo é pouco ativo.",
+    "fundamento": "Citologia: citoplasma e organelas. Vacúolo contrátil.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1069,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Mitocôndrias e cloroplastos têm em comum o fato de",
+    "alternativas": {
+      "A": "possuírem DNA próprio, ribossomos e dupla membrana, o que apoia a teoria endossimbiótica.",
+      "B": "serem exclusivos de células animais.",
+      "C": "realizarem fotossíntese.",
+      "D": "serem desprovidos de membranas.",
+      "E": "produzirem lisossomos."
+    },
+    "gabarito": "A",
+    "comentario": "Ambos têm dupla membrana, DNA circular e ribossomos 70S e se dividem por fissão. Mitocôndrias estão em quase todos os eucariotos, e cloroplastos, em plantas e algas.",
+    "fundamento": "Citologia: citoplasma e organelas. Endossimbiose.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1070,
+    "disciplina": "Biologia",
+    "assunto": "Citoplasma e organelas",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O sistema de endomembranas de uma célula eucariótica é formado por estruturas que se comunicam direta ou indiretamente, por contato ou por vesículas. Fazem parte desse sistema:",
+    "alternativas": {
+      "A": "mitocôndrias, cloroplastos e ribossomos.",
+      "B": "envelope nuclear, retículo endoplasmático, complexo golgiense, lisossomos e vesículas.",
+      "C": "ribossomos, centríolos e citoesqueleto.",
+      "D": "somente a membrana plasmática e a parede celular.",
+      "E": "mitocôndrias, peroxissomos e centríolos."
+    },
+    "gabarito": "B",
+    "comentario": "O envelope nuclear é contínuo com o retículo, que envia vesículas ao Golgi, que forma lisossomos e vesículas de secreção. Mitocôndrias e cloroplastos (origem endossimbiótica) e ribossomos não integram o sistema.",
+    "fundamento": "Citologia: citoplasma e organelas. Sistema de endomembranas.",
     "oficial": false,
     "concurso": "CBMPE"
   }
