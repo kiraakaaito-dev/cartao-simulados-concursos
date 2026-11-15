@@ -80,9 +80,11 @@ function cardLink(v,n){
   var a=document.createElement("a");a.className="aula";a.href=v.href;
   a.innerHTML='<b>'+n+'. '+esc(v.titulo)+'</b><small>'+esc(v.sub||"")+'</small>';return a;
 }
+var az=function(a,b){return a.localeCompare(b,"pt-BR",{sensitivity:"base"});};
 var raiz=document.getElementById("pls"),vazias=[],primeira=true;
-DISCIPLINAS.forEach(function(d){
+DISCIPLINAS.slice().sort(az).forEach(function(d){
   var itens=PLAYLISTS[d];
+  if(itens)itens=itens.slice().sort(function(x,y){return az(x.titulo,y.titulo);});
   if(!itens||!itens.length){vazias.push(d);return;}
   var det=document.createElement("details");det.className="pl";if(primeira){det.open=true;primeira=false;}
   det.innerHTML='<summary><span>'+esc(d)+'</span><small>'+itens.length+(itens.length===1?' aula':' aulas')+'</small></summary>';
