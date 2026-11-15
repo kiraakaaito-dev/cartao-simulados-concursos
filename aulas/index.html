@@ -23,6 +23,12 @@ a.aula{display:block;background:var(--card);border:1px solid var(--line);border-
 a.aula:hover{box-shadow:0 6px 20px rgba(20,33,61,.12)}
 a.aula b{font-family:"Space Grotesk",sans-serif;font-size:1.05rem;display:block}
 a.aula small{color:var(--muted)}
+details.pl{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;padding:0 14px 14px}
+details.pl summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:14px 0;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.05rem}
+details.pl summary::-webkit-details-marker{display:none}
+details.pl summary::before{content:"▶";font-size:.75rem;margin-right:10px;transition:transform .15s}
+details.pl[open] summary::before{transform:rotate(90deg)}
+details.pl summary span{flex:1}details.pl summary small{color:var(--muted);font-weight:500;font-family:Inter,sans-serif;font-size:.85rem}
 h2.sec{font-family:"Space Grotesk",sans-serif;font-size:1.1rem;margin:26px 0 10px}
 .vgrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
 .vcard{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -36,36 +42,52 @@ h2.sec{font-family:"Space Grotesk",sans-serif;font-size:1.1rem;margin:26px 0 10p
 <body>
 <header class="top"><div class="brand"><span>C</span> Cartão · Videoaulas</div><a href="../index.html">← Voltar ao simulado</a></header>
 <main>
-  <h2 class="sec" style="margin-top:0">▶ Videoaulas em vídeo</h2>
-  <p class="sub">Biologia, Física e Matemática. O vídeo só carrega quando você clica em play.</p>
-  <div class="vgrid" id="vgrid"></div>
-  <h1 style="margin-top:30px">Videoaulas com o Professor Cartão</h1>
-  <p class="sub">Direito Previdenciário · teoria da lei + casos práticos de Certo ou Errado</p>
-  <div class="list">
-    <a class="aula" href="segurado-empregado.html"><b>1. Segurado Empregado</b><small>Lei 8.213/91, art. 11, I · 9 cenas, 4 casos</small></a>
-    <a class="aula" href="empregado-domestico.html"><b>2. Empregado Doméstico</b><small>LC 150/15, art. 1º · 11 cenas, 4 casos</small></a>
-    <a class="aula" href="trabalhador-avulso.html"><b>3. Trabalhador Avulso</b><small>Lei 8.213/91, art. 11, VI · 11 cenas, 4 casos</small></a>
-    <a class="aula" href="segurado-especial.html"><b>4. Segurado Especial</b><small>Lei 8.213/91, art. 11, VII · 11 cenas, 4 casos</small></a>
-    <a class="aula" href="contribuinte-individual.html"><b>5. Contribuinte Individual</b><small>Lei 8.213/91, art. 11, V · 11 cenas, 4 casos</small></a>
-    <a class="aula" href="segurado-facultativo.html"><b>6. Segurado Facultativo</b><small>Lei 8.213/91, art. 13 · 11 cenas, 4 casos</small></a>
-  </div>
+  <h1>Videoaulas</h1>
+  <p class="sub">Uma playlist por disciplina. Toque na disciplina para abrir; o vídeo só carrega quando você clica em play.</p>
+  <div id="pls"></div>
+  <p class="sub" id="soon" style="margin-top:20px"></p>
 </main>
 <script>
-// Para adicionar um vídeo: inclua uma linha com o ID do YouTube (parte final do link youtu.be/ID).
-var VIDEOS=[
-  {id:"sgGg0Ix5iLk",titulo:"Citoplasma e organelas",sub:"Biologia · Citologia"}
-];
-var g=document.getElementById("vgrid");
-VIDEOS.forEach(function(v){
+// Para adicionar um vídeo do YouTube: coloque uma linha na disciplina certa, com o ID (parte final de youtu.be/ID).
+var PLAYLISTS={
+  "Biologia":[
+    {id:"sgGg0Ix5iLk",titulo:"Citoplasma e organelas",sub:"Citologia"}
+  ],
+  "Direito Previdenciário":[
+    {href:"segurado-empregado.html",titulo:"Segurado Empregado",sub:"Lei 8.213/91, art. 11, I · 9 cenas, 4 casos"},
+    {href:"empregado-domestico.html",titulo:"Empregado Doméstico",sub:"LC 150/15, art. 1º · 11 cenas, 4 casos"},
+    {href:"trabalhador-avulso.html",titulo:"Trabalhador Avulso",sub:"Lei 8.213/91, art. 11, VI · 11 cenas, 4 casos"},
+    {href:"segurado-especial.html",titulo:"Segurado Especial",sub:"Lei 8.213/91, art. 11, VII · 11 cenas, 4 casos"},
+    {href:"contribuinte-individual.html",titulo:"Contribuinte Individual",sub:"Lei 8.213/91, art. 11, V · 11 cenas, 4 casos"},
+    {href:"segurado-facultativo.html",titulo:"Segurado Facultativo",sub:"Lei 8.213/91, art. 13 · 11 cenas, 4 casos"}
+  ]
+};
+var DISCIPLINAS=["Português", "Raciocínio Lógico", "Informática", "Matemática", "Física", "Química", "Biologia", "Atualidades", "História de Pernambuco", "Língua Estrangeira (Inglês)", "Estatística", "Direito Constitucional", "Direitos e Garantias Fundamentais", "Direito Administrativo", "Administração Pública", "Administração Financeira e Orçamentária", "Direito Penal", "Direito Penal e Processo Penal", "Direito Processual Penal", "Direito Penal Militar", "Direito Processual Penal Militar", "Execução Penal", "Direitos Humanos e Uso da Força", "Direitos Humanos e Legislação Extravagante", "Estatuto Geral das Guardas Municipais", "Legislação Específica", "Legislação de Enfermagem", "Direito Previdenciário"];
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function cardYt(v,n){
   var c=document.createElement("div");c.className="vcard";
-  c.innerHTML='<div class="vplayer" role="button" tabindex="0" aria-label="Assistir '+v.titulo+'"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg"><button type="button" aria-hidden="true">▶</button></div><div class="vinfo"><b>'+v.titulo+'</b><small>'+v.sub+'</small></div>';
+  c.innerHTML='<div class="vplayer" role="button" tabindex="0" aria-label="Assistir '+esc(v.titulo)+'"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg"><button type="button" aria-hidden="true">▶</button></div><div class="vinfo"><b>'+n+'. '+esc(v.titulo)+'</b><small>'+esc(v.sub||"")+'</small></div>';
   var pl=c.querySelector(".vplayer");
-  function tocar(){pl.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.id+'?autoplay=1&rel=0" title="'+v.titulo+'" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';pl.onclick=null;}
+  function tocar(){pl.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.id+'?autoplay=1&rel=0" title="'+esc(v.titulo)+'" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';}
   pl.addEventListener("click",tocar);pl.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();tocar();}});
-  g.appendChild(c);
+  return c;
+}
+function cardLink(v,n){
+  var a=document.createElement("a");a.className="aula";a.href=v.href;
+  a.innerHTML='<b>'+n+'. '+esc(v.titulo)+'</b><small>'+esc(v.sub||"")+'</small>';return a;
+}
+var raiz=document.getElementById("pls"),vazias=[],primeira=true;
+DISCIPLINAS.forEach(function(d){
+  var itens=PLAYLISTS[d];
+  if(!itens||!itens.length){vazias.push(d);return;}
+  var det=document.createElement("details");det.className="pl";if(primeira){det.open=true;primeira=false;}
+  det.innerHTML='<summary><span>'+esc(d)+'</span><small>'+itens.length+(itens.length===1?' aula':' aulas')+'</small></summary>';
+  var g=document.createElement("div");g.className="vgrid";
+  itens.forEach(function(v,i){g.appendChild(v.id?cardYt(v,i+1):cardLink(v,i+1));});
+  det.appendChild(g);raiz.appendChild(det);
 });
+document.getElementById("soon").textContent=vazias.length?"Em breve: "+vazias.join(" · "):"";
 </script>
-<script>try{var t=localStorage.getItem("cartao_tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
 <style>.site-credit{text-align:center;padding:22px 16px 30px;font:400 .82rem system-ui,sans-serif;opacity:.75;margin-top:30px;border-top:1px solid rgba(128,128,160,.3)}.site-credit b{font-weight:700}</style><footer class="site-credit">Site criado por <b>Felipe Henrique Domingo de Queiroz</b></footer>
 </body>
 </html>
