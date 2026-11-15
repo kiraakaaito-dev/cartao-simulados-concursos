@@ -23,12 +23,23 @@ a.aula{display:block;background:var(--card);border:1px solid var(--line);border-
 a.aula:hover{box-shadow:0 6px 20px rgba(20,33,61,.12)}
 a.aula b{font-family:"Space Grotesk",sans-serif;font-size:1.05rem;display:block}
 a.aula small{color:var(--muted)}
+h2.sec{font-family:"Space Grotesk",sans-serif;font-size:1.1rem;margin:26px 0 10px}
+.vgrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.vplayer{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer}
+.vplayer img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}
+.vplayer button{position:absolute;inset:0;margin:auto;width:68px;height:48px;border:0;border-radius:12px;background:#e53935;color:#fff;font-size:1.5rem;cursor:pointer}
+.vplayer iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vinfo{padding:12px 14px}.vinfo b{font-family:"Space Grotesk",sans-serif;display:block}.vinfo small{color:var(--muted)}
 </style>
 </head>
 <body>
 <header class="top"><div class="brand"><span>C</span> Cartão · Videoaulas</div><a href="../index.html">← Voltar ao simulado</a></header>
 <main>
-  <h1>Videoaulas com o Professor Cartão</h1>
+  <h2 class="sec" style="margin-top:0">▶ Videoaulas em vídeo</h2>
+  <p class="sub">Biologia, Física e Matemática. O vídeo só carrega quando você clica em play.</p>
+  <div class="vgrid" id="vgrid"></div>
+  <h1 style="margin-top:30px">Videoaulas com o Professor Cartão</h1>
   <p class="sub">Direito Previdenciário · teoria da lei + casos práticos de Certo ou Errado</p>
   <div class="list">
     <a class="aula" href="segurado-empregado.html"><b>1. Segurado Empregado</b><small>Lei 8.213/91, art. 11, I · 9 cenas, 4 casos</small></a>
@@ -39,6 +50,21 @@ a.aula small{color:var(--muted)}
     <a class="aula" href="segurado-facultativo.html"><b>6. Segurado Facultativo</b><small>Lei 8.213/91, art. 13 · 11 cenas, 4 casos</small></a>
   </div>
 </main>
+<script>
+// Para adicionar um vídeo: inclua uma linha com o ID do YouTube (parte final do link youtu.be/ID).
+var VIDEOS=[
+  {id:"sgGg0Ix5iLk",titulo:"Citoplasma e organelas",sub:"Biologia · Citologia"}
+];
+var g=document.getElementById("vgrid");
+VIDEOS.forEach(function(v){
+  var c=document.createElement("div");c.className="vcard";
+  c.innerHTML='<div class="vplayer" role="button" tabindex="0" aria-label="Assistir '+v.titulo+'"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg"><button type="button" aria-hidden="true">▶</button></div><div class="vinfo"><b>'+v.titulo+'</b><small>'+v.sub+'</small></div>';
+  var pl=c.querySelector(".vplayer");
+  function tocar(){pl.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.id+'?autoplay=1&rel=0" title="'+v.titulo+'" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';pl.onclick=null;}
+  pl.addEventListener("click",tocar);pl.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();tocar();}});
+  g.appendChild(c);
+});
+</script>
 <script>try{var t=localStorage.getItem("cartao_tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
 <style>.site-credit{text-align:center;padding:22px 16px 30px;font:400 .82rem system-ui,sans-serif;opacity:.75;margin-top:30px;border-top:1px solid rgba(128,128,160,.3)}.site-credit b{font-weight:700}</style><footer class="site-credit">Site criado por <b>Felipe Henrique Domingo de Queiroz</b></footer>
 </body>
