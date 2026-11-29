@@ -23096,5 +23096,1385 @@ const QUESTION_BANK = [
     "fundamento": "Citologia: citoplasma e organelas. Sistema de endomembranas.",
     "oficial": false,
     "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1071,
+    "disciplina": "Matemática",
+    "assunto": "Triângulos",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Os ângulos internos de um triângulo são proporcionais a 3, 4 e 5. A medida do maior ângulo é",
+    "alternativas": {
+      "A": "75°",
+      "B": "60°",
+      "C": "72°",
+      "D": "90°",
+      "E": "48°"
+    },
+    "gabarito": "A",
+    "comentario": "3x + 4x + 5x = 12x = 180°, então x = 15°. Os ângulos são 45°, 60° e 75°; o maior mede 75°.",
+    "fundamento": "Geometria plana: triângulos. Soma dos ângulos internos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1072,
+    "disciplina": "Matemática",
+    "assunto": "Triângulos",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Dois lados de um triângulo medem 5 cm e 9 cm. Se o terceiro lado tem medida inteira, ele pode assumir quantos valores diferentes?",
+    "alternativas": {
+      "A": "8",
+      "B": "10",
+      "C": "11",
+      "D": "9",
+      "E": "7"
+    },
+    "gabarito": "D",
+    "comentario": "Condição de existência: 9 − 5 < x < 9 + 5, ou seja, 4 < x < 14. Os inteiros são 5, 6, ..., 13: 9 valores.",
+    "fundamento": "Geometria plana: triângulos. Condição de existência.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1073,
+    "disciplina": "Matemática",
+    "assunto": "Triângulos",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um ângulo externo de um triângulo mede 130°. Um dos ângulos internos não adjacentes a ele mede 70°. O outro ângulo interno não adjacente mede",
+    "alternativas": {
+      "A": "50°",
+      "B": "70°",
+      "C": "110°",
+      "D": "60°",
+      "E": "130°"
+    },
+    "gabarito": "D",
+    "comentario": "O ângulo externo é igual à soma dos dois internos não adjacentes: 130° = 70° + x, então x = 60°.",
+    "fundamento": "Geometria plana: triângulos. Ângulo externo.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1074,
+    "disciplina": "Matemática",
+    "assunto": "Triângulos",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A área de um triângulo de base 14 m e altura 9 m é igual a",
+    "alternativas": {
+      "A": "126 m²",
+      "B": "23 m²",
+      "C": "56 m²",
+      "D": "72 m²",
+      "E": "63 m²"
+    },
+    "gabarito": "E",
+    "comentario": "A = b·h/2 = 14·9/2 = 63 m². Esquecer de dividir por 2 leva ao erro 126.",
+    "fundamento": "Geometria plana: triângulos. Área.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1075,
+    "disciplina": "Matemática",
+    "assunto": "Triângulos",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um terreno triangular tem lados de 10 m, 17 m e 21 m. Pela fórmula de Heron, sua área é igual a",
+    "alternativas": {
+      "A": "84 m²",
+      "B": "105 m²",
+      "C": "120 m²",
+      "D": "72 m²",
+      "E": "168 m²"
+    },
+    "gabarito": "A",
+    "comentario": "Semiperímetro s = (10+17+21)/2 = 24. A = √[24·(24−10)·(24−17)·(24−21)] = √(24·14·7·3) = √7.056 = 84 m².",
+    "fundamento": "Geometria plana: triângulos. Fórmula de Heron.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1076,
+    "disciplina": "Matemática",
+    "assunto": "Triângulos",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um triângulo equilátero tem perímetro de 24 cm. Sua área é igual a",
+    "alternativas": {
+      "A": "32√3 cm²",
+      "B": "8√3 cm²",
+      "C": "64√3 cm²",
+      "D": "24√3 cm²",
+      "E": "16√3 cm²"
+    },
+    "gabarito": "E",
+    "comentario": "Lado = 24/3 = 8 cm. A = l²√3/4 = 64√3/4 = 16√3 cm².",
+    "fundamento": "Geometria plana: triângulos. Triângulo equilátero.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1077,
+    "disciplina": "Matemática",
+    "assunto": "Triângulos",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Dois triângulos são semelhantes. Os lados homólogos medem 6 cm e 15 cm. Se o perímetro do menor é 24 cm, o perímetro do maior é",
+    "alternativas": {
+      "A": "60 cm",
+      "B": "48 cm",
+      "C": "54 cm",
+      "D": "72 cm",
+      "E": "36 cm"
+    },
+    "gabarito": "A",
+    "comentario": "Razão de semelhança = 15/6 = 2,5. Os perímetros mantêm a mesma razão: 24 · 2,5 = 60 cm.",
+    "fundamento": "Geometria plana: triângulos. Semelhança.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1078,
+    "disciplina": "Matemática",
+    "assunto": "Triângulos",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Dois triângulos semelhantes têm razão de semelhança 1 : 3. Se a área do menor é 20 cm², a área do maior é",
+    "alternativas": {
+      "A": "60 cm²",
+      "B": "120 cm²",
+      "C": "240 cm²",
+      "D": "180 cm²",
+      "E": "90 cm²"
+    },
+    "gabarito": "D",
+    "comentario": "A razão entre as áreas é o quadrado da razão de semelhança: (3)² = 9. Área maior = 20 · 9 = 180 cm².",
+    "fundamento": "Geometria plana: triângulos. Razão entre áreas de figuras semelhantes.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1079,
+    "disciplina": "Matemática",
+    "assunto": "Triângulos",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em determinado horário, uma pessoa de 1,8 m projeta uma sombra de 2,4 m. No mesmo instante, uma árvore projeta sombra de 10 m. A altura da árvore é",
+    "alternativas": {
+      "A": "7,5 m",
+      "B": "13,3 m",
+      "C": "6,0 m",
+      "D": "8,0 m",
+      "E": "9,0 m"
+    },
+    "gabarito": "A",
+    "comentario": "Triângulos semelhantes: h/10 = 1,8/2,4, então h = 10 · 0,75 = 7,5 m. Inverter a razão leva a 13,3 m.",
+    "fundamento": "Geometria plana: triângulos. Semelhança e sombras.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1080,
+    "disciplina": "Matemática",
+    "assunto": "Triângulos",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O baricentro de um triângulo divide cada mediana em duas partes na razão 2 : 1. Se uma mediana mede 30 cm, a distância do baricentro ao vértice correspondente é",
+    "alternativas": {
+      "A": "10 cm",
+      "B": "20 cm",
+      "C": "15 cm",
+      "D": "25 cm",
+      "E": "30 cm"
+    },
+    "gabarito": "B",
+    "comentario": "A parte maior (2/3) fica do lado do vértice: 2/3 · 30 = 20 cm. A distância ao ponto médio do lado é 10 cm.",
+    "fundamento": "Geometria plana: triângulos. Baricentro.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1081,
+    "disciplina": "Matemática",
+    "assunto": "Triângulos",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em um triângulo isósceles, cada ângulo da base excede em 30° o ângulo do vértice. A medida do ângulo do vértice é",
+    "alternativas": {
+      "A": "50°",
+      "B": "60°",
+      "C": "40°",
+      "D": "70°",
+      "E": "30°"
+    },
+    "gabarito": "C",
+    "comentario": "Vértice = v; base = v + 30° cada. v + 2(v + 30°) = 180° → 3v = 120° → v = 40° (bases de 70°).",
+    "fundamento": "Geometria plana: triângulos. Triângulo isósceles.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1082,
+    "disciplina": "Matemática",
+    "assunto": "Triângulos",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "No triângulo ABC, o ângulo Â mede 80°. As bissetrizes dos ângulos B̂ e Ĉ se encontram em I (incentro). A medida do ângulo BÎC é",
+    "alternativas": {
+      "A": "100°",
+      "B": "140°",
+      "C": "120°",
+      "D": "110°",
+      "E": "130°"
+    },
+    "gabarito": "E",
+    "comentario": "B̂ + Ĉ = 100°, então as metades somam 50°. No triângulo BIC: BÎC = 180° − 50° = 130° (ou 90° + Â/2).",
+    "fundamento": "Geometria plana: triângulos. Bissetrizes e incentro.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1083,
+    "disciplina": "Matemática",
+    "assunto": "Teorema de Pitágoras",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um triângulo retângulo tem catetos de 9 cm e 12 cm. A hipotenusa mede",
+    "alternativas": {
+      "A": "21 cm",
+      "B": "18 cm",
+      "C": "14 cm",
+      "D": "17 cm",
+      "E": "15 cm"
+    },
+    "gabarito": "E",
+    "comentario": "a² = 9² + 12² = 81 + 144 = 225, então a = 15 cm (terno 3-4-5 multiplicado por 3).",
+    "fundamento": "Geometria plana: teorema de Pitágoras.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1084,
+    "disciplina": "Matemática",
+    "assunto": "Teorema de Pitágoras",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma escada de 13 m está apoiada em uma parede, com o pé a 5 m dela. A altura atingida na parede é",
+    "alternativas": {
+      "A": "8 m",
+      "B": "18 m",
+      "C": "12 m",
+      "D": "10 m",
+      "E": "14 m"
+    },
+    "gabarito": "C",
+    "comentario": "h² = 13² − 5² = 169 − 25 = 144, então h = 12 m (terno 5-12-13).",
+    "fundamento": "Geometria plana: teorema de Pitágoras. Aplicação em escada.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1085,
+    "disciplina": "Matemática",
+    "assunto": "Teorema de Pitágoras",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A diagonal de um quadrado de lado 8 cm mede",
+    "alternativas": {
+      "A": "16 cm",
+      "B": "8√3 cm",
+      "C": "8√2 cm",
+      "D": "64 cm",
+      "E": "16√2 cm"
+    },
+    "gabarito": "C",
+    "comentario": "d = l√2 = 8√2 cm ≈ 11,3 cm.",
+    "fundamento": "Geometria plana: teorema de Pitágoras. Diagonal do quadrado.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1086,
+    "disciplina": "Matemática",
+    "assunto": "Teorema de Pitágoras",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A diagonal de um retângulo de lados 24 cm e 7 cm mede",
+    "alternativas": {
+      "A": "31 cm",
+      "B": "25 cm",
+      "C": "17 cm",
+      "D": "26 cm",
+      "E": "23 cm"
+    },
+    "gabarito": "B",
+    "comentario": "d² = 24² + 7² = 576 + 49 = 625, então d = 25 cm (terno 7-24-25).",
+    "fundamento": "Geometria plana: teorema de Pitágoras. Diagonal do retângulo.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1087,
+    "disciplina": "Matemática",
+    "assunto": "Teorema de Pitágoras",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A altura de um triângulo equilátero de lado 10 cm mede",
+    "alternativas": {
+      "A": "10√3 cm",
+      "B": "5√2 cm",
+      "C": "5 cm",
+      "D": "10√2 cm",
+      "E": "5√3 cm"
+    },
+    "gabarito": "E",
+    "comentario": "A altura divide a base ao meio: h² = 10² − 5² = 75, então h = 5√3 cm (h = l√3/2).",
+    "fundamento": "Geometria plana: teorema de Pitágoras. Altura do triângulo equilátero.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1088,
+    "disciplina": "Matemática",
+    "assunto": "Teorema de Pitágoras",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em um triângulo retângulo, a hipotenusa mede 41 cm e um dos catetos mede 9 cm. A medida do outro cateto é",
+    "alternativas": {
+      "A": "40 cm",
+      "B": "32 cm",
+      "C": "38 cm",
+      "D": "50 cm",
+      "E": "36 cm"
+    },
+    "gabarito": "A",
+    "comentario": "c² = 41² − 9² = 1.681 − 81 = 1.600, então c = 40 cm (terno 9-40-41).",
+    "fundamento": "Geometria plana: teorema de Pitágoras.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1089,
+    "disciplina": "Matemática",
+    "assunto": "Teorema de Pitágoras",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Qual das ternas de medidas pode representar os lados de um triângulo retângulo?",
+    "alternativas": {
+      "A": "6, 8 e 10",
+      "B": "4, 5 e 6",
+      "C": "5, 6 e 7",
+      "D": "7, 8 e 9",
+      "E": "8, 9 e 10"
+    },
+    "gabarito": "A",
+    "comentario": "Só 6² + 8² = 36 + 64 = 100 = 10². Nas demais, a soma dos quadrados dos menores não é igual ao quadrado do maior.",
+    "fundamento": "Geometria plana: teorema de Pitágoras. Recíproca do teorema.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1090,
+    "disciplina": "Matemática",
+    "assunto": "Teorema de Pitágoras",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "As diagonais de um losango medem 16 cm e 12 cm. O lado desse losango mede",
+    "alternativas": {
+      "A": "14 cm",
+      "B": "20 cm",
+      "C": "10 cm",
+      "D": "8 cm",
+      "E": "12 cm"
+    },
+    "gabarito": "C",
+    "comentario": "As diagonais se cruzam em ângulo reto e ao meio: catetos 8 e 6. Lado = √(8² + 6²) = 10 cm.",
+    "fundamento": "Geometria plana: teorema de Pitágoras. Aplicação em losango.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1091,
+    "disciplina": "Matemática",
+    "assunto": "Teorema de Pitágoras",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em um triângulo retângulo de hipotenusa 20 cm, os catetos estão na razão 3 : 4. A área do triângulo é",
+    "alternativas": {
+      "A": "120 cm²",
+      "B": "60 cm²",
+      "C": "96 cm²",
+      "D": "48 cm²",
+      "E": "192 cm²"
+    },
+    "gabarito": "C",
+    "comentario": "Catetos 3k e 4k: 9k² + 16k² = 400, então k = 4 e os catetos medem 12 e 16. Área = 12·16/2 = 96 cm².",
+    "fundamento": "Geometria plana: teorema de Pitágoras. Razão entre catetos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1092,
+    "disciplina": "Matemática",
+    "assunto": "Teorema de Pitágoras",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Os catetos de um triângulo retângulo medem 6 cm e 8 cm. A altura relativa à hipotenusa mede",
+    "alternativas": {
+      "A": "5 cm",
+      "B": "4 cm",
+      "C": "6,4 cm",
+      "D": "3,6 cm",
+      "E": "4,8 cm"
+    },
+    "gabarito": "E",
+    "comentario": "Hipotenusa = 10. Como b·c = a·h, h = 6·8/10 = 4,8 cm.",
+    "fundamento": "Geometria plana: teorema de Pitágoras. Relações métricas no triângulo retângulo.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1093,
+    "disciplina": "Matemática",
+    "assunto": "Teorema de Pitágoras",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em um triângulo retângulo, a hipotenusa mede 25 cm e um cateto mede 15 cm. A projeção desse cateto sobre a hipotenusa mede",
+    "alternativas": {
+      "A": "9 cm",
+      "B": "12 cm",
+      "C": "15 cm",
+      "D": "16 cm",
+      "E": "10 cm"
+    },
+    "gabarito": "A",
+    "comentario": "Relação métrica: b² = a·m, então 15² = 25·m, e m = 225/25 = 9 cm.",
+    "fundamento": "Geometria plana: teorema de Pitágoras. Projeções dos catetos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1094,
+    "disciplina": "Matemática",
+    "assunto": "Teorema de Pitágoras",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um triângulo isósceles tem base de 16 cm e lados congruentes de 17 cm. Sua área é",
+    "alternativas": {
+      "A": "136 cm²",
+      "B": "240 cm²",
+      "C": "60 cm²",
+      "D": "100 cm²",
+      "E": "120 cm²"
+    },
+    "gabarito": "E",
+    "comentario": "A altura cai no ponto médio da base: h = √(17² − 8²) = √225 = 15 cm. Área = 16·15/2 = 120 cm².",
+    "fundamento": "Geometria plana: teorema de Pitágoras. Altura do triângulo isósceles.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1095,
+    "disciplina": "Matemática",
+    "assunto": "Círculo e circunferência",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Adotando π = 3,14, o comprimento de uma circunferência de raio 5 cm é",
+    "alternativas": {
+      "A": "15,7 cm",
+      "B": "78,5 cm",
+      "C": "31,4 cm",
+      "D": "62,8 cm",
+      "E": "25 cm"
+    },
+    "gabarito": "C",
+    "comentario": "C = 2πr = 2 · 3,14 · 5 = 31,4 cm.",
+    "fundamento": "Geometria plana: círculo e circunferência. Comprimento.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1096,
+    "disciplina": "Matemática",
+    "assunto": "Círculo e circunferência",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Adotando π = 3,14, a área de um círculo de diâmetro 20 cm é",
+    "alternativas": {
+      "A": "628 cm²",
+      "B": "314 cm²",
+      "C": "1.256 cm²",
+      "D": "62,8 cm²",
+      "E": "31,4 cm²"
+    },
+    "gabarito": "B",
+    "comentario": "Raio = 10 cm. A = πr² = 3,14 · 100 = 314 cm². Usar o diâmetro como raio leva a 1.256.",
+    "fundamento": "Geometria plana: círculo e circunferência. Área do círculo.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1097,
+    "disciplina": "Matemática",
+    "assunto": "Círculo e circunferência",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Adotando π = 3,14, uma circunferência tem comprimento de 62,8 cm. O raio mede",
+    "alternativas": {
+      "A": "20 cm",
+      "B": "5 cm",
+      "C": "10 cm",
+      "D": "31,4 cm",
+      "E": "6,28 cm"
+    },
+    "gabarito": "C",
+    "comentario": "C = 2πr → r = 62,8/(2 · 3,14) = 10 cm.",
+    "fundamento": "Geometria plana: círculo e circunferência. Comprimento e raio.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1098,
+    "disciplina": "Matemática",
+    "assunto": "Círculo e circunferência",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Se o raio de um círculo é dobrado, a sua área fica multiplicada por",
+    "alternativas": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "8",
+      "E": "π"
+    },
+    "gabarito": "C",
+    "comentario": "A = πr². Com raio 2r: A' = π(2r)² = 4πr², isto é, 4 vezes a área original.",
+    "fundamento": "Geometria plana: círculo e circunferência. Variação da área com o raio.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1099,
+    "disciplina": "Matemática",
+    "assunto": "Círculo e circunferência",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Adotando π = 3,14, a área de um setor circular de 90° em um círculo de raio 10 cm é",
+    "alternativas": {
+      "A": "78,5 cm²",
+      "B": "157 cm²",
+      "C": "31,4 cm²",
+      "D": "314 cm²",
+      "E": "62,8 cm²"
+    },
+    "gabarito": "A",
+    "comentario": "90° é 1/4 do círculo: (1/4) · 3,14 · 100 = 78,5 cm².",
+    "fundamento": "Geometria plana: círculo e circunferência. Setor circular.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1100,
+    "disciplina": "Matemática",
+    "assunto": "Círculo e circunferência",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Adotando π = 3,14, o comprimento de um arco de 60° em uma circunferência de raio 12 cm é",
+    "alternativas": {
+      "A": "12,56 cm",
+      "B": "25,12 cm",
+      "C": "37,68 cm",
+      "D": "6,28 cm",
+      "E": "75,36 cm"
+    },
+    "gabarito": "A",
+    "comentario": "60° é 1/6 da circunferência: (1/6) · 2 · 3,14 · 12 = 12,56 cm.",
+    "fundamento": "Geometria plana: círculo e circunferência. Comprimento do arco.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1101,
+    "disciplina": "Matemática",
+    "assunto": "Círculo e circunferência",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Adotando π = 3,14, a área de uma coroa circular de raios 9 cm e 5 cm é",
+    "alternativas": {
+      "A": "113,04 cm²",
+      "B": "175,84 cm²",
+      "C": "254,34 cm²",
+      "D": "87,92 cm²",
+      "E": "351,68 cm²"
+    },
+    "gabarito": "B",
+    "comentario": "A = π(R² − r²) = 3,14 · (81 − 25) = 3,14 · 56 = 175,84 cm².",
+    "fundamento": "Geometria plana: círculo e circunferência. Coroa circular.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1102,
+    "disciplina": "Matemática",
+    "assunto": "Círculo e circunferência",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em uma circunferência, um ângulo central mede 100°. Um ângulo inscrito que subtende o mesmo arco mede",
+    "alternativas": {
+      "A": "100°",
+      "B": "50°",
+      "C": "200°",
+      "D": "25°",
+      "E": "80°"
+    },
+    "gabarito": "B",
+    "comentario": "O ângulo inscrito vale metade do central que subtende o mesmo arco: 100°/2 = 50°.",
+    "fundamento": "Geometria plana: círculo e circunferência. Ângulos na circunferência.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1103,
+    "disciplina": "Matemática",
+    "assunto": "Círculo e circunferência",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um triângulo ABC está inscrito em uma circunferência, com o lado AB sendo um diâmetro. Se o ângulo Â mede 35°, o ângulo B̂ mede",
+    "alternativas": {
+      "A": "35°",
+      "B": "55°",
+      "C": "90°",
+      "D": "45°",
+      "E": "65°"
+    },
+    "gabarito": "B",
+    "comentario": "Ângulo inscrito em semicircunferência é reto: Ĉ = 90°. Logo B̂ = 180° − 90° − 35° = 55°.",
+    "fundamento": "Geometria plana: círculo e circunferência. Ângulo inscrito na semicircunferência.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1104,
+    "disciplina": "Matemática",
+    "assunto": "Círculo e circunferência",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um quadrado está inscrito em uma circunferência de raio 6 cm. A área do quadrado é",
+    "alternativas": {
+      "A": "36 cm²",
+      "B": "72 cm²",
+      "C": "144 cm²",
+      "D": "108 cm²",
+      "E": "36√2 cm²"
+    },
+    "gabarito": "B",
+    "comentario": "A diagonal é o diâmetro: d = 12 cm. Área = d²/2 = 144/2 = 72 cm² (lado 6√2).",
+    "fundamento": "Geometria plana: círculo e circunferência. Quadrado inscrito.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1105,
+    "disciplina": "Matemática",
+    "assunto": "Círculo e circunferência",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "De um ponto P externo a uma circunferência de centro O traçam-se as tangentes PA e PB (A e B pontos de tangência). Se o ângulo APB mede 50°, o ângulo central AÔB mede",
+    "alternativas": {
+      "A": "50°",
+      "B": "130°",
+      "C": "100°",
+      "D": "140°",
+      "E": "65°"
+    },
+    "gabarito": "B",
+    "comentario": "Os raios OA e OB são perpendiculares às tangentes (90° cada). No quadrilátero PAOB: AÔB = 360° − 90° − 90° − 50° = 130°.",
+    "fundamento": "Geometria plana: círculo e circunferência. Tangentes.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1106,
+    "disciplina": "Matemática",
+    "assunto": "Círculo e circunferência",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Adotando π = 3,14, uma roda de raio 0,5 m dá 100 voltas completas sem deslizar. A distância percorrida é",
+    "alternativas": {
+      "A": "314 m",
+      "B": "157 m",
+      "C": "628 m",
+      "D": "31,4 m",
+      "E": "78,5 m"
+    },
+    "gabarito": "A",
+    "comentario": "Em cada volta, a roda percorre C = 2πr = 3,14 m. Em 100 voltas: 314 m.",
+    "fundamento": "Geometria plana: círculo e circunferência. Comprimento da circunferência.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1107,
+    "disciplina": "Física",
+    "assunto": "Calorimetria",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Quantas calorias são necessárias para aquecer 300 g de água de 20 °C a 60 °C? (c da água = 1 cal/g·°C)",
+    "alternativas": {
+      "A": "12.000 cal",
+      "B": "6.000 cal",
+      "C": "18.000 cal",
+      "D": "24.000 cal",
+      "E": "1.200 cal"
+    },
+    "gabarito": "A",
+    "comentario": "Q = m · c · ΔT = 300 · 1 · 40 = 12.000 cal.",
+    "fundamento": "Termologia: calorimetria. Calor sensível.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1108,
+    "disciplina": "Física",
+    "assunto": "Calorimetria",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um bloco de ferro de 200 g tem calor específico de 0,11 cal/g·°C. Sua capacidade térmica é",
+    "alternativas": {
+      "A": "22 cal/°C",
+      "B": "0,11 cal/°C",
+      "C": "220 cal/°C",
+      "D": "1.818 cal/°C",
+      "E": "200 cal/°C"
+    },
+    "gabarito": "A",
+    "comentario": "C = m · c = 200 · 0,11 = 22 cal/°C.",
+    "fundamento": "Termologia: calorimetria. Capacidade térmica.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1109,
+    "disciplina": "Física",
+    "assunto": "Calorimetria",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Quanto calor é necessário para fundir 60 g de gelo a 0 °C? (L de fusão = 80 cal/g)",
+    "alternativas": {
+      "A": "32.400 cal",
+      "B": "480 cal",
+      "C": "4.800 cal",
+      "D": "1.400 cal",
+      "E": "48.000 cal"
+    },
+    "gabarito": "C",
+    "comentario": "Q = m · L = 60 · 80 = 4.800 cal, sem variação de temperatura.",
+    "fundamento": "Termologia: calorimetria. Calor latente de fusão.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1110,
+    "disciplina": "Física",
+    "assunto": "Calorimetria",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Qual é o calor necessário para vaporizar 100 g de água já a 100 °C? (L de vaporização = 540 cal/g)",
+    "alternativas": {
+      "A": "5.400 cal",
+      "B": "8.000 cal",
+      "C": "540 cal",
+      "D": "54.000 cal",
+      "E": "62.000 cal"
+    },
+    "gabarito": "D",
+    "comentario": "Q = m · L = 100 · 540 = 54.000 cal, com a temperatura mantida em 100 °C.",
+    "fundamento": "Termologia: calorimetria. Calor latente de vaporização.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1111,
+    "disciplina": "Física",
+    "assunto": "Calorimetria",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Misturam-se 100 g de água a 80 °C e 300 g de água a 20 °C em um recipiente isolado. A temperatura final de equilíbrio é",
+    "alternativas": {
+      "A": "50 °C",
+      "B": "45 °C",
+      "C": "35 °C",
+      "D": "40 °C",
+      "E": "30 °C"
+    },
+    "gabarito": "C",
+    "comentario": "T = (100·80 + 300·20)/(100 + 300) = 14.000/400 = 35 °C (média ponderada pelas massas).",
+    "fundamento": "Termologia: calorimetria. Equilíbrio térmico.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1112,
+    "disciplina": "Física",
+    "assunto": "Calorimetria",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em um recipiente isolado, colocam-se 200 g de gelo a 0 °C e 800 g de água a 25 °C. Dado L de fusão = 80 cal/g e c da água = 1 cal/g·°C, a temperatura final é",
+    "alternativas": {
+      "A": "0 °C",
+      "B": "5 °C",
+      "C": "4 °C",
+      "D": "8 °C",
+      "E": "10 °C"
+    },
+    "gabarito": "C",
+    "comentario": "A água pode ceder 800·25 = 20.000 cal até 0 °C; fundir o gelo exige 200·80 = 16.000 cal. Sobram 4.000 cal para aquecer 1.000 g: ΔT = 4 °C.",
+    "fundamento": "Termologia: calorimetria. Mistura com mudança de estado.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1113,
+    "disciplina": "Física",
+    "assunto": "Calorimetria",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Colocam-se 100 g de gelo a 0 °C em 200 g de água a 20 °C, em recipiente isolado. (L de fusão = 80 cal/g; c da água = 1 cal/g·°C.) No equilíbrio térmico,",
+    "alternativas": {
+      "A": "a temperatura é 0 °C e todo o gelo derrete.",
+      "B": "a temperatura é 10 °C.",
+      "C": "a temperatura é 6,7 °C.",
+      "D": "a temperatura é 0 °C e restam 50 g de gelo.",
+      "E": "a temperatura é 0 °C e restam 100 g de gelo."
+    },
+    "gabarito": "D",
+    "comentario": "A água cede, até 0 °C, 200·20 = 4.000 cal. Para fundir todo o gelo seriam necessárias 8.000 cal. Derretem 4.000/80 = 50 g; sobram 50 g de gelo, com o sistema a 0 °C.",
+    "fundamento": "Termologia: calorimetria. Equilíbrio com mudança de estado.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1114,
+    "disciplina": "Física",
+    "assunto": "Calorimetria",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um aquecedor de 800 W aquece 1 kg de água de 20 °C a 60 °C, sem perdas. Considerando 1 cal = 4 J e c = 1 cal/g·°C, o tempo necessário é",
+    "alternativas": {
+      "A": "50 s",
+      "B": "160 s",
+      "C": "200 s",
+      "D": "40 s",
+      "E": "800 s"
+    },
+    "gabarito": "C",
+    "comentario": "Q = 1.000 · 1 · 40 = 40.000 cal = 160.000 J. Como P = Q/Δt, Δt = 160.000/800 = 200 s.",
+    "fundamento": "Termologia: calorimetria. Potência e calor.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1115,
+    "disciplina": "Física",
+    "assunto": "Calorimetria",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Duas esferas de mesma massa recebem a mesma quantidade de calor. A esfera A tem calor específico 0,1 cal/g·°C e a esfera B, 0,2 cal/g·°C. Em relação à variação de temperatura,",
+    "alternativas": {
+      "A": "a variação de B é o dobro da de A.",
+      "B": "as duas variam igualmente.",
+      "C": "A não varia de temperatura.",
+      "D": "a variação de A é a metade da de B.",
+      "E": "a variação de A é o dobro da de B."
+    },
+    "gabarito": "E",
+    "comentario": "ΔT = Q/(m·c). Com Q e m iguais, ΔT é inversamente proporcional a c: o material de menor calor específico (A) varia o dobro.",
+    "fundamento": "Termologia: calorimetria. Calor específico.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1116,
+    "disciplina": "Física",
+    "assunto": "Calorimetria",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Qual a quantidade de calor necessária para transformar 50 g de gelo a −10 °C em vapor de água a 100 °C? (c do gelo = 0,5; c da água = 1 cal/g·°C; L de fusão = 80 cal/g; L de vaporização = 540 cal/g)",
+    "alternativas": {
+      "A": "31.250 cal",
+      "B": "9.250 cal",
+      "C": "40.250 cal",
+      "D": "36.000 cal",
+      "E": "36.250 cal"
+    },
+    "gabarito": "E",
+    "comentario": "Gelo até 0 °C: 50·0,5·10 = 250. Fusão: 50·80 = 4.000. Água de 0 a 100 °C: 50·1·100 = 5.000. Vaporização: 50·540 = 27.000. Total = 36.250 cal.",
+    "fundamento": "Termologia: calorimetria. Curva de aquecimento.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1117,
+    "disciplina": "Física",
+    "assunto": "Calorimetria",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O alto calor específico da água (1 cal/g·°C) explica por que, em regiões litorâneas, as variações de temperatura são menores. Isso ocorre porque a água",
+    "alternativas": {
+      "A": "conduz calor melhor que qualquer sólido.",
+      "B": "tem baixa capacidade térmica.",
+      "C": "não troca calor com o ambiente.",
+      "D": "tem temperatura de fusão de 100 °C.",
+      "E": "precisa receber ou ceder muito calor para variar sua temperatura."
+    },
+    "gabarito": "E",
+    "comentario": "Alto calor específico significa que muita energia é necessária para variar a temperatura da água em 1 °C: ela esquenta e esfria devagar, moderando o clima.",
+    "fundamento": "Termologia: calorimetria. Calor específico da água.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1118,
+    "disciplina": "Física",
+    "assunto": "Calorimetria",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um bloco de 500 g com calor específico de 0,4 cal/g·°C, a 100 °C, é colocado em 800 g de água a 20 °C em um calorímetro ideal. A temperatura de equilíbrio é",
+    "alternativas": {
+      "A": "36 °C",
+      "B": "30 °C",
+      "C": "40 °C",
+      "D": "28 °C",
+      "E": "45 °C"
+    },
+    "gabarito": "A",
+    "comentario": "500·0,4·(100 − T) = 800·1·(T − 20) → 20.000 − 200T = 800T − 16.000 → 1.000T = 36.000 → T = 36 °C.",
+    "fundamento": "Termologia: calorimetria. Calorímetro.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1119,
+    "disciplina": "Física",
+    "assunto": "Propagação do calor",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A energia do Sol chega à Terra atravessando o vácuo do espaço. O processo de propagação do calor responsável por isso é a",
+    "alternativas": {
+      "A": "condução",
+      "B": "convecção",
+      "C": "condução e convecção",
+      "D": "evaporação",
+      "E": "irradiação"
+    },
+    "gabarito": "E",
+    "comentario": "Somente a irradiação (ondas eletromagnéticas) se propaga no vácuo. Condução e convecção exigem meio material.",
+    "fundamento": "Termologia: propagação do calor. Irradiação.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1120,
+    "disciplina": "Física",
+    "assunto": "Propagação do calor",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O cabo metálico de uma panela esquenta mesmo sem contato direto com a chama. O principal processo de propagação do calor nesse caso é a",
+    "alternativas": {
+      "A": "convecção",
+      "B": "irradiação no vácuo",
+      "C": "vaporização",
+      "D": "dilatação",
+      "E": "condução"
+    },
+    "gabarito": "E",
+    "comentario": "Em sólidos, o calor se propaga por condução: a agitação térmica passa de partícula a partícula, sem transporte de matéria.",
+    "fundamento": "Termologia: propagação do calor. Condução.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1121,
+    "disciplina": "Física",
+    "assunto": "Propagação do calor",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Aparelhos de ar-condicionado costumam ser instalados na parte alta das paredes. Isso favorece o resfriamento do ambiente por",
+    "alternativas": {
+      "A": "condução",
+      "B": "irradiação",
+      "C": "convecção",
+      "D": "sublimação",
+      "E": "difração"
+    },
+    "gabarito": "C",
+    "comentario": "O ar frio, mais denso, desce, e o ar quente, menos denso, sobe, formando correntes de convecção que homogeneízam a temperatura.",
+    "fundamento": "Termologia: propagação do calor. Convecção.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1122,
+    "disciplina": "Física",
+    "assunto": "Propagação do calor",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em uma garrafa térmica, a existência de vácuo entre as paredes duplas de vidro tem como função principal reduzir a propagação do calor por",
+    "alternativas": {
+      "A": "condução e convecção",
+      "B": "irradiação apenas",
+      "C": "evaporação",
+      "D": "dilatação",
+      "E": "sublimação"
+    },
+    "gabarito": "A",
+    "comentario": "O vácuo não tem partículas: impede condução e convecção. A superfície espelhada reduz a irradiação.",
+    "fundamento": "Termologia: propagação do calor. Garrafa térmica.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1123,
+    "disciplina": "Física",
+    "assunto": "Propagação do calor",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Pela lei de Fourier (Φ = k·A·ΔT/L), mantidos os demais fatores, se a espessura L de uma parede for dobrada, o fluxo de calor",
+    "alternativas": {
+      "A": "cai pela metade",
+      "B": "dobra",
+      "C": "quadruplica",
+      "D": "não se altera",
+      "E": "cai a um quarto"
+    },
+    "gabarito": "A",
+    "comentario": "Φ é inversamente proporcional a L. Dobrando L, o fluxo cai à metade.",
+    "fundamento": "Termologia: propagação do calor. Lei de Fourier.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1124,
+    "disciplina": "Física",
+    "assunto": "Propagação do calor",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma parede de área 4 m² e espessura 0,2 m tem condutividade térmica 0,5 W/m·K. Se as faces estão com diferença de temperatura de 20 K, o fluxo de calor é",
+    "alternativas": {
+      "A": "20 W",
+      "B": "200 W",
+      "C": "80 W",
+      "D": "400 W",
+      "E": "2.000 W"
+    },
+    "gabarito": "B",
+    "comentario": "Φ = k·A·ΔT/L = 0,5 · 4 · 20/0,2 = 40/0,2 = 200 W.",
+    "fundamento": "Termologia: propagação do calor. Fluxo de calor por condução.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1125,
+    "disciplina": "Física",
+    "assunto": "Propagação do calor",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Ao tocar, à mesma temperatura ambiente, uma barra de metal e uma de madeira, a de metal parece mais fria. Isso ocorre porque o metal",
+    "alternativas": {
+      "A": "conduz calor melhor e retira calor da mão mais rapidamente.",
+      "B": "está de fato a uma temperatura menor.",
+      "C": "tem maior calor latente.",
+      "D": "tem menor condutividade térmica.",
+      "E": "irradia mais calor para o ar."
+    },
+    "gabarito": "A",
+    "comentario": "A temperatura é a mesma, mas o metal é melhor condutor, retirando calor da mão mais rápido; a sensação de frio vem do fluxo de calor.",
+    "fundamento": "Termologia: propagação do calor. Condutores e isolantes.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1126,
+    "disciplina": "Física",
+    "assunto": "Propagação do calor",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em uma parede, a área é triplicada, a espessura é dobrada e a diferença de temperatura se mantém, com o mesmo material. O fluxo de calor fica multiplicado por",
+    "alternativas": {
+      "A": "1,5",
+      "B": "6",
+      "C": "3",
+      "D": "2",
+      "E": "0,5"
+    },
+    "gabarito": "A",
+    "comentario": "Φ = kAΔT/L é proporcional a A e inversamente proporcional a L: fator = 3/2 = 1,5.",
+    "fundamento": "Termologia: propagação do calor. Lei de Fourier.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1127,
+    "disciplina": "Física",
+    "assunto": "Propagação do calor",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Durante o dia, na orla marítima, sopra a brisa do mar para a terra. Isso ocorre porque o ar sobre o continente",
+    "alternativas": {
+      "A": "esfria mais que o do mar e desce.",
+      "B": "aquece mais, fica menos denso e sobe, sendo substituído pelo ar mais frio do mar.",
+      "C": "tem pressão maior que a do mar.",
+      "D": "não troca calor com o solo.",
+      "E": "é mais denso que o ar sobre o mar."
+    },
+    "gabarito": "B",
+    "comentario": "A terra aquece mais rápido (menor calor específico). O ar sobre ela sobe e o ar mais frio do mar ocupa o lugar: convecção.",
+    "fundamento": "Termologia: propagação do calor. Convecção na natureza.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1128,
+    "disciplina": "Física",
+    "assunto": "Propagação do calor",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Sobre a propagação do calor, é correto afirmar que",
+    "alternativas": {
+      "A": "a convecção ocorre em sólidos e no vácuo.",
+      "B": "a condução ocorre com transporte de matéria.",
+      "C": "o calor se propaga espontaneamente do corpo mais frio para o mais quente.",
+      "D": "a irradiação não necessita de meio material para ocorrer.",
+      "E": "a convecção independe da diferença de densidade."
+    },
+    "gabarito": "D",
+    "comentario": "A irradiação ocorre por ondas eletromagnéticas e se propaga no vácuo. Condução não transporta matéria; convecção só ocorre em fluidos; o calor flui do mais quente ao mais frio.",
+    "fundamento": "Termologia: propagação do calor. Propagação do calor: conceitos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1129,
+    "disciplina": "Física",
+    "assunto": "Propagação do calor",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O congelador de uma geladeira doméstica fica na parte superior para que o resfriamento se faça principalmente por",
+    "alternativas": {
+      "A": "convecção",
+      "B": "condução",
+      "C": "irradiação",
+      "D": "sublimação",
+      "E": "vaporização"
+    },
+    "gabarito": "A",
+    "comentario": "O ar frio, mais denso, desce, enquanto o ar mais quente sobe até o congelador: correntes de convecção.",
+    "fundamento": "Termologia: propagação do calor. Convecção em refrigeradores.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1130,
+    "disciplina": "Física",
+    "assunto": "Propagação do calor",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma parede de 3 m², espessura 0,3 m e condutividade 0,6 W/m·K tem diferença de temperatura de 10 K entre as faces. Em 1 hora, a quantidade de calor que a atravessa é",
+    "alternativas": {
+      "A": "60 J",
+      "B": "3.600 J",
+      "C": "21.600 J",
+      "D": "2.160 J",
+      "E": "216.000 J"
+    },
+    "gabarito": "E",
+    "comentario": "Φ = 0,6·3·10/0,3 = 60 W. Q = Φ · Δt = 60 · 3.600 = 216.000 J.",
+    "fundamento": "Termologia: propagação do calor. Fluxo e quantidade de calor.",
+    "oficial": false,
+    "concurso": "CBMPE"
   }
 ];
