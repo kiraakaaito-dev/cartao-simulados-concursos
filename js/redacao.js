@@ -28,6 +28,48 @@
         { n: "Norma culta", d: "Ortografia, acentuação, pontuação, concordância, regência, crase e registro formal.", max: 20 }
       ]
     },
+    cbmpe_soldado: {
+      nome: "CBMPE Soldado — edital (40 pontos, Instituto AOCP)",
+      linhas: [15, 20],
+      criterios: [
+        { n: "Atendimento e desenvolvimento do tema", d: "Informatividade e argumentação: aborda o tema por inteiro, com ideias, hipóteses e argumentos pertinentes.", max: 10 },
+        { n: "Coesão e coerência", d: "Coesão entre e dentro dos parágrafos (conectivos, retomadas) e coerência das ideias, sem contradição.", max: 10 },
+        { n: "Estrutura textual", d: "Atendimento à estrutura dissertativa (introdução, desenvolvimento, conclusão) e à divisão em parágrafos.", max: 10 },
+        { n: "Modalidade gramatical", d: "Pontuação, grafia (incluindo legibilidade), concordância, regência e colocação pronominal.", max: 10 }
+      ],
+      penal: [
+        "NOTA ZERO: fugir ao tema ou não desenvolvê-lo",
+        "NOTA ZERO: não usar a tipologia exigida (dissertação)",
+        "NOTA ZERO: desestruturação textual acentuada ou ofensa ao pudor",
+        "NOTA ZERO: escrever a lápis ou com tinta que não seja azul ou preta",
+        "NOTA ZERO: não usar a Folha da Versão Definitiva, entregá-la em branco, com letra ilegível ou espaçamento excessivo",
+        "NOTA ZERO: qualquer identificação (nome, número, letra, sinal, desenho ou código) na folha",
+        "Texto fora do local próprio ou além de 20 linhas é desconsiderado; fora dos limites de 15 a 20 linhas há perda de pontos",
+        "Rascunho não é avaliado",
+        "Eliminação: nota inferior ao mínimo (12 de 40 para Soldado; 9 de 30 para 2º Tenente)"
+    ]
+    },
+    cbmpe_oficial: {
+      nome: "CBMPE 2º Tenente — edital (30 pontos, Instituto AOCP)",
+      linhas: [15, 20],
+      criterios: [
+        { n: "Atendimento e desenvolvimento do tema", d: "Informatividade e argumentação: aborda o tema por inteiro, com ideias, hipóteses e argumentos pertinentes.", max: 8 },
+        { n: "Coesão e coerência", d: "Coesão entre e dentro dos parágrafos (conectivos, retomadas) e coerência das ideias, sem contradição.", max: 8 },
+        { n: "Estrutura textual", d: "Atendimento à estrutura dissertativa (introdução, desenvolvimento, conclusão) e à divisão em parágrafos.", max: 7 },
+        { n: "Modalidade gramatical", d: "Pontuação, grafia (incluindo legibilidade), concordância, regência e colocação pronominal.", max: 7 }
+      ],
+      penal: [
+        "NOTA ZERO: fugir ao tema ou não desenvolvê-lo",
+        "NOTA ZERO: não usar a tipologia exigida (dissertação)",
+        "NOTA ZERO: desestruturação textual acentuada ou ofensa ao pudor",
+        "NOTA ZERO: escrever a lápis ou com tinta que não seja azul ou preta",
+        "NOTA ZERO: não usar a Folha da Versão Definitiva, entregá-la em branco, com letra ilegível ou espaçamento excessivo",
+        "NOTA ZERO: qualquer identificação (nome, número, letra, sinal, desenho ou código) na folha",
+        "Texto fora do local próprio ou além de 20 linhas é desconsiderado; fora dos limites de 15 a 20 linhas há perda de pontos",
+        "Rascunho não é avaliado",
+        "Eliminação: nota inferior ao mínimo (12 de 40 para Soldado; 9 de 30 para 2º Tenente)"
+    ]
+    },
     cebraspe: {
       nome: "Estilo Cebraspe — macro e microestrutura (aproximado)",
       linhas: [20, 30],
@@ -52,8 +94,8 @@
   const EDITAIS = [
     { id: "pmpe-soldado", nome: "PMPE — Soldado", eixos: ["seg", "dh", "soc", "tec", "pol", "edu", "reg"] },
     { id: "pmpe-oficial", nome: "PMPE — 2º Tenente (QOPM)", eixos: ["seg", "dh", "pol", "soc", "tec", "edu", "reg"] },
-    { id: "cbmpe-soldado", nome: "CBMPE — Soldado", eixos: ["amb", "saude", "soc", "tec", "edu", "pol", "reg"] },
-    { id: "cbmpe-oficial", nome: "CBMPE — 2º Tenente (QOC)", eixos: ["amb", "saude", "pol", "soc", "tec", "edu", "reg"] },
+    { id: "cbmpe-soldado", modelo: "cbmpe_soldado", nome: "CBMPE — Soldado", eixos: ["amb", "saude", "soc", "tec", "edu", "pol", "reg"] },
+    { id: "cbmpe-oficial", modelo: "cbmpe_oficial", nome: "CBMPE — 2º Tenente (QOC)", eixos: ["amb", "saude", "pol", "soc", "tec", "edu", "reg"] },
     { id: "outro", nome: "Outro concurso (judiciário, polícia civil/federal etc.)", eixos: ["seg", "dh", "pol", "soc", "tec", "edu", "saude", "amb"] }
   ];
   const EIXOS = {
@@ -210,6 +252,12 @@
   }
   const palavras = s => (s.trim().match(/\S+/g) || []).length;
 
+  function aplicarModelo(k) {
+    R.modelo = k; R.criterios = null;
+    R.linhasMin = MODELOS[k].linhas[0]; R.linhasMax = MODELOS[k].linhas[1];
+    R.penal = (MODELOS[k].penal || PENAL_PADRAO).slice();
+  }
+
   function montarPedido() {
     const crit = criterios();
     const ed = EDITAIS.find(e => e.id === R.edital);
@@ -263,7 +311,7 @@
     </div>
     <div class="card">
       <h3>Critérios de pontuação</h3>
-      <p class="hint">Modelos aproximados, escritos de memória: confira com o seu edital e edite os pontos à vontade.</p>
+      <p class="hint">Os modelos CBMPE seguem a Tabela 12.2 do edital (Soldado: 4 critérios de 10 pontos = 40; 2º Tenente: 8+8+7+7 = 30). Os demais são aproximados: confira com o seu edital e edite os pontos à vontade.</p>
       <div class="pl-row" style="margin-bottom:10px">${Object.keys(MODELOS).map(k => `<button class="btn btn-sm ${R.modelo === k && !R.criterios ? "btn-accent" : "btn-ghost"}" data-rd-modelo="${k}">${esc(MODELOS[k].nome)}</button>`).join("")}</div>
       <div class="rd-crit">${crit.map((c, i) => `
         <div class="rd-crit-row">
@@ -287,7 +335,7 @@
     if (!t || !t.txt) return "";
     return `<div class="rd-prova">
       <div class="rd-prova-h">PROPOSTA DE REDAÇÃO</div>
-      <p class="rd-cmd">A partir da leitura dos textos motivadores seguintes e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo sobre o tema <b>“${esc(t.t)}”</b>, apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista. Escreva de ${R.linhasMin} a ${R.linhasMax} linhas.</p>
+      <p class="rd-cmd">A partir da leitura dos textos motivadores seguintes e com base nos conhecimentos construídos ao longo de sua formação, redija texto ${/^cbmpe/.test(R.modelo) ? `dissertativo sobre o tema <b>“${esc(t.t)}”</b>, apresentando valores, opiniões, hipóteses e ideias` : `dissertativo-argumentativo sobre o tema <b>“${esc(t.t)}”</b>, apresentando proposta de intervenção que respeite os direitos humanos`}. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista. Escreva de ${R.linhasMin} a ${R.linhasMax} linhas.</p>
       <div class="rd-txt"><b>TEXTO I</b><p>${esc(t.txt[0])}</p></div>
       <div class="rd-txt"><b>TEXTO II</b><p>${esc(t.txt[1])}</p></div>
       <small class="hint">Textos elaborados para este treino, no estilo das coletâneas de prova. Servem de referência e não são trechos de provas reais.</small>
@@ -392,10 +440,14 @@
     const r = root();
     const $ = s => r.querySelector(s), $$ = s => r.querySelectorAll(s);
     $$("[data-rd-passo]").forEach(b => b.addEventListener("click", () => { if (b.disabled) return; R.passo = +b.dataset.rdPasso; salvar(); render(); }));
-    $$("[data-rd-edital]").forEach(b => b.addEventListener("click", () => { R.edital = b.dataset.rdEdital; salvar(); render(); }));
+    $$("[data-rd-edital]").forEach(b => b.addEventListener("click", () => {
+      R.edital = b.dataset.rdEdital;
+      const e = EDITAIS.find(x => x.id === R.edital);
+      if (e && e.modelo) { aplicarModelo(e.modelo); }
+      salvar(); render();
+    }));
     $$("[data-rd-modelo]").forEach(b => b.addEventListener("click", () => {
-      R.modelo = b.dataset.rdModelo; R.criterios = null;
-      R.linhasMin = MODELOS[R.modelo].linhas[0]; R.linhasMax = MODELOS[R.modelo].linhas[1]; salvar(); render();
+      aplicarModelo(b.dataset.rdModelo); salvar(); render();
     }));
     const ed = $("#rdEdital");
     if (ed) ed.addEventListener("change", () => {
