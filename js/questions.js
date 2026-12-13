@@ -24476,5 +24476,1937 @@ const QUESTION_BANK = [
     "fundamento": "Termologia: propagação do calor. Fluxo e quantidade de calor.",
     "oficial": false,
     "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1131,
+    "disciplina": "Física",
+    "assunto": "Grandezas físicas, unidades e vetores",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A ordem de grandeza de 4,5 × 10⁶ é",
+    "alternativas": {
+      "A": "10⁷",
+      "B": "10⁶",
+      "C": "10⁵",
+      "D": "10⁸",
+      "E": "4,5"
+    },
+    "gabarito": "A",
+    "comentario": "Se a mantissa é maior ou igual a 3,16, soma-se 1 ao expoente: 4,5 ≥ 3,16, então a ordem de grandeza é 10⁷.",
+    "fundamento": "Física: notação científica e ordem de grandeza.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1132,
+    "disciplina": "Física",
+    "assunto": "Grandezas físicas, unidades e vetores",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um veículo trafega a 108 km/h. Em unidades do SI, essa velocidade é de",
+    "alternativas": {
+      "A": "108 m/s",
+      "B": "389 m/s",
+      "C": "15 m/s",
+      "D": "60 m/s",
+      "E": "30 m/s"
+    },
+    "gabarito": "E",
+    "comentario": "Divide-se por 3,6: 108/3,6 = 30 m/s. Multiplicar por 3,6 daria 389, erro comum.",
+    "fundamento": "Física: conversão de unidades.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1133,
+    "disciplina": "Física",
+    "assunto": "Grandezas físicas, unidades e vetores",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Duas forças de módulo 5 N formam entre si um ângulo de 60°. O módulo da resultante é (cos 60° = 0,5)",
+    "alternativas": {
+      "A": "5√3 N",
+      "B": "10 N",
+      "C": "5 N",
+      "D": "5√2 N",
+      "E": "25 N"
+    },
+    "gabarito": "A",
+    "comentario": "R² = 5² + 5² + 2·5·5·cos 60° = 25 + 25 + 25 = 75, então R = √75 = 5√3 N ≈ 8,7 N.",
+    "fundamento": "Física: soma de vetores (lei dos cossenos).",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1134,
+    "disciplina": "Física",
+    "assunto": "Grandezas físicas, unidades e vetores",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Entre as grandezas abaixo, é escalar:",
+    "alternativas": {
+      "A": "a quantidade de movimento",
+      "B": "o impulso",
+      "C": "o trabalho de uma força",
+      "D": "o campo elétrico",
+      "E": "a aceleração"
+    },
+    "gabarito": "C",
+    "comentario": "Trabalho tem apenas módulo (e sinal). Quantidade de movimento, impulso, campo elétrico e aceleração são vetoriais.",
+    "fundamento": "Física: grandezas escalares e vetoriais.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1135,
+    "disciplina": "Física",
+    "assunto": "Cinemática",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma viatura mantém 90 km/h. O tempo para percorrer 45 km é",
+    "alternativas": {
+      "A": "50 min",
+      "B": "2 h",
+      "C": "15 min",
+      "D": "1 h",
+      "E": "30 min"
+    },
+    "gabarito": "E",
+    "comentario": "t = ΔS/v = 45/90 = 0,5 h = 30 min.",
+    "fundamento": "Física: movimento uniforme.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1136,
+    "disciplina": "Física",
+    "assunto": "Cinemática",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Dois carros, A a 20 m/s e B a 30 m/s, aproximam-se em sentidos opostos na mesma estrada, separados por 500 m. Eles se encontram após",
+    "alternativas": {
+      "A": "50 s",
+      "B": "25 s",
+      "C": "5 s",
+      "D": "10 s",
+      "E": "20 s"
+    },
+    "gabarito": "D",
+    "comentario": "Sentidos opostos: velocidade relativa 20 + 30 = 50 m/s. t = 500/50 = 10 s. (50 s seria o caso de mesmo sentido.)",
+    "fundamento": "Física: encontro de móveis.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1137,
+    "disciplina": "Física",
+    "assunto": "Cinemática",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um corpo parte do repouso com aceleração constante de 2 m/s². Após 10 s, sua velocidade e o deslocamento são, respectivamente,",
+    "alternativas": {
+      "A": "20 m/s e 100 m",
+      "B": "20 m/s e 200 m",
+      "C": "10 m/s e 100 m",
+      "D": "20 m/s e 50 m",
+      "E": "200 m/s e 100 m"
+    },
+    "gabarito": "A",
+    "comentario": "v = a t = 20 m/s; ΔS = a t²/2 = 2·100/2 = 100 m.",
+    "fundamento": "Física: MUV.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1138,
+    "disciplina": "Física",
+    "assunto": "Cinemática",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma moto a 20 m/s freia com desaceleração constante de 5 m/s². A distância percorrida até parar é",
+    "alternativas": {
+      "A": "40 m",
+      "B": "80 m",
+      "C": "20 m",
+      "D": "100 m",
+      "E": "10 m"
+    },
+    "gabarito": "A",
+    "comentario": "Torricelli: 0 = 20² − 2·5·ΔS, então ΔS = 400/10 = 40 m.",
+    "fundamento": "Física: MUV e equação de Torricelli.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1139,
+    "disciplina": "Física",
+    "assunto": "Cinemática",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um objeto é abandonado de 45 m de altura (g = 10 m/s², sem resistência do ar). O tempo de queda e a velocidade ao atingir o solo são",
+    "alternativas": {
+      "A": "3 s e 30 m/s",
+      "B": "4,5 s e 45 m/s",
+      "C": "3 s e 15 m/s",
+      "D": "9 s e 90 m/s",
+      "E": "1,5 s e 15 m/s"
+    },
+    "gabarito": "A",
+    "comentario": "h = g t²/2 → t² = 9, t = 3 s. v = g t = 30 m/s.",
+    "fundamento": "Física: queda livre.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1140,
+    "disciplina": "Física",
+    "assunto": "Cinemática",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um corpo é lançado verticalmente para cima com 20 m/s (g = 10 m/s²). A altura máxima e o tempo até voltar ao ponto de lançamento são",
+    "alternativas": {
+      "A": "40 m e 4 s",
+      "B": "20 m e 4 s",
+      "C": "20 m e 2 s",
+      "D": "10 m e 4 s",
+      "E": "20 m e 8 s"
+    },
+    "gabarito": "B",
+    "comentario": "h = v₀²/2g = 400/20 = 20 m. Subida de 2 s e descida de 2 s: total 4 s.",
+    "fundamento": "Física: lançamento vertical.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1141,
+    "disciplina": "Física",
+    "assunto": "Cinemática",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma pedra é lançada horizontalmente a 15 m/s do alto de um penhasco de 80 m (g = 10 m/s²). O alcance horizontal é",
+    "alternativas": {
+      "A": "120 m",
+      "B": "80 m",
+      "C": "15 m",
+      "D": "60 m",
+      "E": "40 m"
+    },
+    "gabarito": "D",
+    "comentario": "Tempo de queda: t = √(2·80/10) = 4 s. Alcance = v₀·t = 15·4 = 60 m.",
+    "fundamento": "Física: lançamento horizontal.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1142,
+    "disciplina": "Física",
+    "assunto": "Cinemática",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um projétil é lançado do solo com 50 m/s a 53° (sen 53° = 0,8; cos 53° = 0,6; g = 10 m/s²). A altura máxima e o alcance são",
+    "alternativas": {
+      "A": "40 m e 240 m",
+      "B": "80 m e 120 m",
+      "C": "160 m e 240 m",
+      "D": "80 m e 300 m",
+      "E": "80 m e 240 m"
+    },
+    "gabarito": "E",
+    "comentario": "vₓ = 30 m/s e v_y = 40 m/s. h = 40²/20 = 80 m. Subida de 4 s, voo de 8 s: alcance = 30·8 = 240 m.",
+    "fundamento": "Física: lançamento oblíquo.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1143,
+    "disciplina": "Física",
+    "assunto": "Cinemática",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em um gráfico v × t, a velocidade de um corpo cresce linearmente de 0 a 12 m/s em 4 s. A aceleração e o deslocamento nesse intervalo são",
+    "alternativas": {
+      "A": "3 m/s² e 48 m",
+      "B": "3 m/s² e 24 m",
+      "C": "12 m/s² e 24 m",
+      "D": "3 m/s² e 12 m",
+      "E": "6 m/s² e 24 m"
+    },
+    "gabarito": "B",
+    "comentario": "a = 12/4 = 3 m/s². O deslocamento é a área do triângulo: 4·12/2 = 24 m.",
+    "fundamento": "Física: gráfico velocidade × tempo.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1144,
+    "disciplina": "Física",
+    "assunto": "Movimento circular",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma roda de raio 0,5 m gira com frequência de 2 Hz. Adotando π = 3,14, a velocidade linear de um ponto da borda é",
+    "alternativas": {
+      "A": "12,56 m/s",
+      "B": "3,14 m/s",
+      "C": "25,12 m/s",
+      "D": "6,28 m/s",
+      "E": "1,57 m/s"
+    },
+    "gabarito": "D",
+    "comentario": "v = 2π f R = 2·3,14·2·0,5 = 6,28 m/s.",
+    "fundamento": "Física: movimento circular uniforme.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1145,
+    "disciplina": "Física",
+    "assunto": "Movimento circular",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Para a mesma roda (R = 0,5 m; f = 2 Hz; π = 3,14), a aceleração centrípeta de um ponto da borda é aproximadamente",
+    "alternativas": {
+      "A": "39 m/s²",
+      "B": "12,6 m/s²",
+      "C": "79 m/s²",
+      "D": "158 m/s²",
+      "E": "6,3 m/s²"
+    },
+    "gabarito": "C",
+    "comentario": "a_c = v²/R = (6,28)²/0,5 ≈ 39,4/0,5 ≈ 79 m/s².",
+    "fundamento": "Física: aceleração centrípeta.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1146,
+    "disciplina": "Física",
+    "assunto": "Movimento circular",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um carro faz uma curva plana de raio 80 m. Com coeficiente de atrito estático de 0,5 e g = 10 m/s², a velocidade máxima sem derrapar é",
+    "alternativas": {
+      "A": "40 m/s",
+      "B": "10 m/s",
+      "C": "20 m/s",
+      "D": "28 m/s",
+      "E": "5 m/s"
+    },
+    "gabarito": "C",
+    "comentario": "O atrito é a centrípeta: μ m g = m v²/R, então v² = 0,5·10·80 = 400 e v = 20 m/s (72 km/h).",
+    "fundamento": "Física: força centrípeta e atrito.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1147,
+    "disciplina": "Física",
+    "assunto": "Movimento circular",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "No movimento circular uniforme, é correto afirmar que",
+    "alternativas": {
+      "A": "a aceleração é nula, pois a velocidade é constante.",
+      "B": "a aceleração é tangente à trajetória.",
+      "C": "a aceleração é dirigida ao centro e o módulo da velocidade é constante.",
+      "D": "a força resultante é nula.",
+      "E": "a velocidade é constante em módulo, direção e sentido."
+    },
+    "gabarito": "C",
+    "comentario": "A direção da velocidade muda, então há aceleração centrípeta, apontando ao centro. O módulo de v permanece constante.",
+    "fundamento": "Física: MCU.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1148,
+    "disciplina": "Física",
+    "assunto": "Leis de Newton",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma pessoa de 60 kg está sobre uma balança em um elevador que sobe com aceleração de 2 m/s² (g = 10 m/s²). A balança indica",
+    "alternativas": {
+      "A": "480 N",
+      "B": "600 N",
+      "C": "120 N",
+      "D": "720 N",
+      "E": "1.200 N"
+    },
+    "gabarito": "D",
+    "comentario": "N − P = m a, então N = m(g + a) = 60·12 = 720 N.",
+    "fundamento": "Física: leis de Newton, elevador.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1149,
+    "disciplina": "Física",
+    "assunto": "Leis de Newton",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um bloco de 20 kg repousa em piso horizontal (μ_e = 0,5; μ_c = 0,4; g = 10 m/s²). Uma força horizontal de 80 N é aplicada. O atrito que atua sobre o bloco vale",
+    "alternativas": {
+      "A": "100 N",
+      "B": "80 N",
+      "C": "200 N",
+      "D": "40 N",
+      "E": "0 N"
+    },
+    "gabarito": "B",
+    "comentario": "O atrito estático máximo é 0,5·200 = 100 N. Como 80 N é menor que 100 N, o bloco não se move e o atrito iguala a força aplicada: 80 N.",
+    "fundamento": "Física: atrito estático.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1150,
+    "disciplina": "Física",
+    "assunto": "Leis de Newton",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Para o mesmo bloco (20 kg; μ_c = 0,4; g = 10 m/s²), após iniciado o movimento, o atrito cinético vale",
+    "alternativas": {
+      "A": "100 N",
+      "B": "200 N",
+      "C": "40 N",
+      "D": "80 N",
+      "E": "0 N"
+    },
+    "gabarito": "D",
+    "comentario": "f_c = μ_c N = 0,4·200 = 80 N.",
+    "fundamento": "Física: atrito cinético.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1151,
+    "disciplina": "Física",
+    "assunto": "Leis de Newton",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um bloco de 3 kg sobre mesa lisa está ligado, por fio ideal e polia, a um bloco pendente de 2 kg (g = 10 m/s²). A aceleração do sistema e a tração no fio são",
+    "alternativas": {
+      "A": "4 m/s² e 20 N",
+      "B": "2 m/s² e 12 N",
+      "C": "5 m/s² e 12 N",
+      "D": "4 m/s² e 12 N",
+      "E": "4 m/s² e 8 N"
+    },
+    "gabarito": "D",
+    "comentario": "20 = (3 + 2) a, então a = 4 m/s². T = m₁ a = 3·4 = 12 N.",
+    "fundamento": "Física: dinâmica de blocos ligados.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1152,
+    "disciplina": "Física",
+    "assunto": "Leis de Newton",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um bloco desce um plano inclinado liso de 37° (sen 37° = 0,6; g = 10 m/s²). A aceleração do bloco é",
+    "alternativas": {
+      "A": "6 m/s²",
+      "B": "8 m/s²",
+      "C": "10 m/s²",
+      "D": "0,6 m/s²",
+      "E": "4 m/s²"
+    },
+    "gabarito": "A",
+    "comentario": "a = g sen θ = 10·0,6 = 6 m/s².",
+    "fundamento": "Física: plano inclinado.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1153,
+    "disciplina": "Física",
+    "assunto": "Leis de Newton",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "De acordo com a terceira lei de Newton, é correto afirmar que as forças de ação e reação",
+    "alternativas": {
+      "A": "atuam em corpos diferentes e não se anulam.",
+      "B": "atuam no mesmo corpo e se anulam.",
+      "C": "têm módulos diferentes.",
+      "D": "têm mesmo sentido.",
+      "E": "existem apenas em corpos em movimento."
+    },
+    "gabarito": "A",
+    "comentario": "Ação e reação têm mesmo módulo e direção, sentidos opostos, mas atuam em corpos distintos, por isso não se equilibram.",
+    "fundamento": "Física: 3ª lei de Newton.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1154,
+    "disciplina": "Física",
+    "assunto": "Leis de Newton",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um carro de 800 kg está sujeito a uma força resultante de 2.400 N. Sua aceleração é",
+    "alternativas": {
+      "A": "3 m/s²",
+      "B": "0,33 m/s²",
+      "C": "30 m/s²",
+      "D": "6 m/s²",
+      "E": "1,5 m/s²"
+    },
+    "gabarito": "A",
+    "comentario": "F = m a, então a = 2.400/800 = 3 m/s².",
+    "fundamento": "Física: 2ª lei de Newton.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1155,
+    "disciplina": "Física",
+    "assunto": "Quantidade de movimento",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um chute faz uma bola de 0,4 kg, inicialmente parada, sair a 20 m/s. O contato dura 0,02 s. O impulso e a força média são, respectivamente,",
+    "alternativas": {
+      "A": "8 N·s e 160 N",
+      "B": "0,4 N·s e 400 N",
+      "C": "160 N·s e 8 N",
+      "D": "8 N·s e 4 N",
+      "E": "8 N·s e 400 N"
+    },
+    "gabarito": "E",
+    "comentario": "I = ΔQ = 0,4·20 = 8 N·s. F = I/Δt = 8/0,02 = 400 N.",
+    "fundamento": "Física: impulso e quantidade de movimento.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1156,
+    "disciplina": "Física",
+    "assunto": "Quantidade de movimento",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um carro de 2 kg a 6 m/s colide com outro de 4 kg parado e eles seguem juntos. A velocidade final é",
+    "alternativas": {
+      "A": "3 m/s",
+      "B": "1 m/s",
+      "C": "2 m/s",
+      "D": "6 m/s",
+      "E": "4 m/s"
+    },
+    "gabarito": "C",
+    "comentario": "Conservação: 2·6 = (2 + 4)V, então V = 2 m/s.",
+    "fundamento": "Física: colisão perfeitamente inelástica.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1157,
+    "disciplina": "Física",
+    "assunto": "Quantidade de movimento",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Na colisão descrita acima (2 kg a 6 m/s contra 4 kg parado, seguindo juntos), a energia cinética dissipada é",
+    "alternativas": {
+      "A": "12 J",
+      "B": "36 J",
+      "C": "6 J",
+      "D": "48 J",
+      "E": "24 J"
+    },
+    "gabarito": "E",
+    "comentario": "E_c inicial = ½·2·36 = 36 J; final = ½·6·4 = 12 J. Perda = 24 J.",
+    "fundamento": "Física: energia em colisões.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1158,
+    "disciplina": "Física",
+    "assunto": "Quantidade de movimento",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um canhão de 1.000 kg, inicialmente em repouso, dispara horizontalmente um projétil de 10 kg a 200 m/s. A velocidade de recuo do canhão é",
+    "alternativas": {
+      "A": "20 m/s",
+      "B": "0,2 m/s",
+      "C": "200 m/s",
+      "D": "2 m/s",
+      "E": "4 m/s"
+    },
+    "gabarito": "D",
+    "comentario": "Conservação: 0 = 10·200 + 1.000·V, então V = −2 m/s (módulo 2 m/s, sentido contrário).",
+    "fundamento": "Física: conservação da quantidade de movimento.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1159,
+    "disciplina": "Física",
+    "assunto": "Quantidade de movimento",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma bola de 0,5 kg chega a uma parede com 10 m/s e volta com 10 m/s no sentido oposto. O módulo do impulso recebido é",
+    "alternativas": {
+      "A": "5 N·s",
+      "B": "0",
+      "C": "10 N·s",
+      "D": "20 N·s",
+      "E": "2,5 N·s"
+    },
+    "gabarito": "C",
+    "comentario": "ΔQ = 0,5·10 − 0,5·(−10) = 10 N·s.",
+    "fundamento": "Física: teorema do impulso.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1160,
+    "disciplina": "Física",
+    "assunto": "Equilíbrio e torque",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em uma gangorra, uma criança de 30 kg está a 2 m do apoio. Para o equilíbrio, uma criança de 40 kg deve sentar a que distância do apoio?",
+    "alternativas": {
+      "A": "2 m",
+      "B": "1 m",
+      "C": "1,5 m",
+      "D": "2,5 m",
+      "E": "0,75 m"
+    },
+    "gabarito": "C",
+    "comentario": "Torques iguais: 30·2 = 40·d, então d = 1,5 m.",
+    "fundamento": "Física: torque e equilíbrio.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1161,
+    "disciplina": "Física",
+    "assunto": "Equilíbrio e torque",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma força de 50 N é aplicada a 0,6 m do apoio de uma alavanca em equilíbrio. A carga, a 0,2 m do apoio do outro lado, vale",
+    "alternativas": {
+      "A": "50 N",
+      "B": "16,7 N",
+      "C": "30 N",
+      "D": "100 N",
+      "E": "150 N"
+    },
+    "gabarito": "E",
+    "comentario": "F₁d₁ = F₂d₂: 50·0,6 = F·0,2, então F = 150 N.",
+    "fundamento": "Física: alavancas.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1162,
+    "disciplina": "Física",
+    "assunto": "Equilíbrio e torque",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma prancha homogênea de 6 m e 300 N está apoiada nas extremidades A e B. Uma carga de 600 N é colocada a 2 m de A. A reação do apoio B é",
+    "alternativas": {
+      "A": "350 N",
+      "B": "550 N",
+      "C": "450 N",
+      "D": "300 N",
+      "E": "900 N"
+    },
+    "gabarito": "A",
+    "comentario": "Torques em relação a A: N_B·6 = 300·3 + 600·2 = 2.100, então N_B = 350 N (e N_A = 900 − 350 = 550 N).",
+    "fundamento": "Física: equilíbrio de corpo rígido.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1163,
+    "disciplina": "Física",
+    "assunto": "Hidrostática",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A pressão total, em atm, a 20 m de profundidade na água (p_atm = 10⁵ Pa; d = 1.000 kg/m³; g = 10 m/s²) é de",
+    "alternativas": {
+      "A": "2 atm",
+      "B": "21 atm",
+      "C": "1 atm",
+      "D": "3 atm",
+      "E": "4 atm"
+    },
+    "gabarito": "D",
+    "comentario": "p = p_atm + d g h = 10⁵ + 1.000·10·20 = 3 × 10⁵ Pa = 3 atm.",
+    "fundamento": "Física: teorema de Stevin.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1164,
+    "disciplina": "Física",
+    "assunto": "Hidrostática",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em uma prensa hidráulica, A₁ = 20 cm² e A₂ = 500 cm². Aplica-se F₁ = 40 N no êmbolo menor. A força no êmbolo maior é",
+    "alternativas": {
+      "A": "1,6 N",
+      "B": "800 N",
+      "C": "100 N",
+      "D": "1.000 N",
+      "E": "500 N"
+    },
+    "gabarito": "D",
+    "comentario": "F₂ = F₁·A₂/A₁ = 40·500/20 = 1.000 N.",
+    "fundamento": "Física: princípio de Pascal.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1165,
+    "disciplina": "Física",
+    "assunto": "Hidrostática",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um cubo de aresta 10 cm está totalmente imerso na água (d = 1.000 kg/m³; g = 10 m/s²). O empuxo sobre ele é",
+    "alternativas": {
+      "A": "1 N",
+      "B": "100 N",
+      "C": "10 N",
+      "D": "0,1 N",
+      "E": "1.000 N"
+    },
+    "gabarito": "C",
+    "comentario": "V = 10⁻³ m³; E = d V g = 1.000·10⁻³·10 = 10 N.",
+    "fundamento": "Física: empuxo (Arquimedes).",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1166,
+    "disciplina": "Física",
+    "assunto": "Hidrostática",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um corpo de densidade 0,6 g/cm³ flutua na água (1 g/cm³). A fração do seu volume que fica imersa é",
+    "alternativas": {
+      "A": "40%",
+      "B": "100%",
+      "C": "60%",
+      "D": "6%",
+      "E": "84%"
+    },
+    "gabarito": "C",
+    "comentario": "Fração imersa = d_corpo/d_fluido = 0,6/1,0 = 60%.",
+    "fundamento": "Física: flutuação.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1167,
+    "disciplina": "Física",
+    "assunto": "Hidrostática",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um bloco de 2 kg e volume de 1 L é solto na água (d = 1.000 kg/m³; g = 10 m/s²). A aceleração inicial do bloco é",
+    "alternativas": {
+      "A": "10 m/s²",
+      "B": "20 m/s²",
+      "C": "5 m/s²",
+      "D": "2 m/s²",
+      "E": "15 m/s²"
+    },
+    "gabarito": "C",
+    "comentario": "P = 20 N; E = 1.000·10⁻³·10 = 10 N. a = (P − E)/m = 10/2 = 5 m/s², para baixo.",
+    "fundamento": "Física: peso aparente e empuxo.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1168,
+    "disciplina": "Física",
+    "assunto": "Energia, trabalho e potência",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma força de 50 N, formando 60° com o deslocamento, move um corpo por 10 m. O trabalho realizado é (cos 60° = 0,5)",
+    "alternativas": {
+      "A": "250 J",
+      "B": "500 J",
+      "C": "433 J",
+      "D": "50 J",
+      "E": "25 J"
+    },
+    "gabarito": "A",
+    "comentario": "W = F d cos θ = 50·10·0,5 = 250 J.",
+    "fundamento": "Física: trabalho de uma força.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1169,
+    "disciplina": "Física",
+    "assunto": "Energia, trabalho e potência",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um carro de 1.000 kg a 72 km/h freia com força constante de 5.000 N. A distância até parar é",
+    "alternativas": {
+      "A": "40 m",
+      "B": "400 m",
+      "C": "20 m",
+      "D": "80 m",
+      "E": "10 m"
+    },
+    "gabarito": "A",
+    "comentario": "v = 20 m/s; E_c = ½·1.000·400 = 2 × 10⁵ J. −F d = 0 − E_c, então d = 2×10⁵/5.000 = 40 m.",
+    "fundamento": "Física: teorema trabalho-energia.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1170,
+    "disciplina": "Física",
+    "assunto": "Energia, trabalho e potência",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um objeto é abandonado de 20 m de altura (g = 10 m/s²; sem atrito com o ar). A velocidade ao chegar ao solo é",
+    "alternativas": {
+      "A": "10 m/s",
+      "B": "40 m/s",
+      "C": "200 m/s",
+      "D": "20 m/s",
+      "E": "14 m/s"
+    },
+    "gabarito": "D",
+    "comentario": "m g h = ½ m v², então v = √(2·10·20) = 20 m/s.",
+    "fundamento": "Física: conservação da energia mecânica.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1171,
+    "disciplina": "Física",
+    "assunto": "Energia, trabalho e potência",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma mola de constante 200 N/m é comprimida 0,1 m e lança um bloco de 0,5 kg sobre piso liso. A velocidade do bloco é",
+    "alternativas": {
+      "A": "4 m/s",
+      "B": "2 m/s",
+      "C": "1 m/s",
+      "D": "0,5 m/s",
+      "E": "20 m/s"
+    },
+    "gabarito": "B",
+    "comentario": "E_pe = ½·200·0,01 = 1 J. 1 = ½·0,5·v², então v = 2 m/s.",
+    "fundamento": "Física: energia potencial elástica.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1172,
+    "disciplina": "Física",
+    "assunto": "Energia, trabalho e potência",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma bomba eleva 1.000 kg de água a 20 m em 100 s, com rendimento de 80% (g = 10 m/s²). A potência elétrica necessária é",
+    "alternativas": {
+      "A": "2.000 W",
+      "B": "1.600 W",
+      "C": "200 W",
+      "D": "3.125 W",
+      "E": "2.500 W"
+    },
+    "gabarito": "E",
+    "comentario": "Trabalho útil = 1.000·10·20 = 2 × 10⁵ J; P_útil = 2.000 W. P_total = P_útil/η = 2.000/0,8 = 2.500 W.",
+    "fundamento": "Física: potência e rendimento.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1173,
+    "disciplina": "Física",
+    "assunto": "Energia, trabalho e potência",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um bloco de 2 kg desce uma rampa de altura 5 m e chega ao final com 8 m/s (g = 10 m/s²). A energia dissipada pelo atrito é",
+    "alternativas": {
+      "A": "100 J",
+      "B": "36 J",
+      "C": "64 J",
+      "D": "28 J",
+      "E": "8 J"
+    },
+    "gabarito": "B",
+    "comentario": "E_p inicial = 2·10·5 = 100 J; E_c final = ½·2·64 = 64 J. Dissipada = 100 − 64 = 36 J.",
+    "fundamento": "Física: forças dissipativas.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1174,
+    "disciplina": "Física",
+    "assunto": "Energia, trabalho e potência",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Se a velocidade de um corpo dobra, sua energia cinética",
+    "alternativas": {
+      "A": "fica multiplicada por 2.",
+      "B": "fica dividida por 2.",
+      "C": "fica multiplicada por 4.",
+      "D": "não se altera.",
+      "E": "fica multiplicada por 8."
+    },
+    "gabarito": "C",
+    "comentario": "E_c = ½ m v²: dobrando v, E_c fica multiplicada por 2² = 4.",
+    "fundamento": "Física: energia cinética.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1175,
+    "disciplina": "Física",
+    "assunto": "Gravitação",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um planeta tem massa igual a 2 vezes a da Terra e raio 2 vezes maior. Sua gravidade superficial, sendo g_Terra = 10 m/s², é",
+    "alternativas": {
+      "A": "10 m/s²",
+      "B": "20 m/s²",
+      "C": "2,5 m/s²",
+      "D": "5 m/s²",
+      "E": "40 m/s²"
+    },
+    "gabarito": "D",
+    "comentario": "g = G M/R²: g' = G(2M)/(2R)² = g/2 = 5 m/s².",
+    "fundamento": "Física: gravitação universal.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1176,
+    "disciplina": "Física",
+    "assunto": "Gravitação",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um planeta orbita o Sol com raio médio 4 vezes maior que o da Terra. Pela 3ª lei de Kepler, seu período, em anos, é",
+    "alternativas": {
+      "A": "8",
+      "B": "4",
+      "C": "16",
+      "D": "64",
+      "E": "2"
+    },
+    "gabarito": "A",
+    "comentario": "T²/R³ = constante: T² = 4³ = 64, então T = 8 anos.",
+    "fundamento": "Física: 3ª lei de Kepler.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1177,
+    "disciplina": "Física",
+    "assunto": "Gravitação",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um satélite está a uma distância de 2R do centro da Terra (R = raio da Terra). A força gravitacional sobre ele, em relação ao valor na superfície, é",
+    "alternativas": {
+      "A": "1/2",
+      "B": "2 vezes",
+      "C": "1/4",
+      "D": "4 vezes",
+      "E": "1/8"
+    },
+    "gabarito": "C",
+    "comentario": "F ∝ 1/d²: dobrando a distância, a força cai a 1/2² = 1/4.",
+    "fundamento": "Física: lei da gravitação.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1178,
+    "disciplina": "Física",
+    "assunto": "Gravitação",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "As marés de maior amplitude (sizígia) ocorrem",
+    "alternativas": {
+      "A": "nas luas quarto crescente e quarto minguante.",
+      "B": "somente no verão.",
+      "C": "apenas na Lua nova.",
+      "D": "quando a Lua está mais distante do Sol.",
+      "E": "na Lua nova e na Lua cheia, com Sol, Terra e Lua alinhados."
+    },
+    "gabarito": "E",
+    "comentario": "Com Sol, Terra e Lua alinhados (Lua nova e cheia), as atrações gravitacionais se somam. Na quadratura (quartos), a amplitude é menor.",
+    "fundamento": "Física: marés.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1179,
+    "disciplina": "Física",
+    "assunto": "Eletrostática",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Duas cargas de 2 μC e 3 μC estão a 0,3 m no vácuo (k = 9 × 10⁹ N·m²/C²). A força entre elas é",
+    "alternativas": {
+      "A": "6 N",
+      "B": "0,6 N",
+      "C": "0,06 N",
+      "D": "5,4 N",
+      "E": "0,18 N"
+    },
+    "gabarito": "B",
+    "comentario": "F = k Q q/d² = 9×10⁹·2×10⁻⁶·3×10⁻⁶/0,09 = 0,054/0,09 = 0,6 N (repulsão).",
+    "fundamento": "Física: lei de Coulomb.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1180,
+    "disciplina": "Física",
+    "assunto": "Eletrostática",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma carga Q = 4 μC gera, no vácuo, um campo elétrico. A 0,6 m dela, o campo vale (k = 9 × 10⁹)",
+    "alternativas": {
+      "A": "6,0 × 10⁴ N/C",
+      "B": "3,6 × 10⁴ N/C",
+      "C": "1,0 × 10⁵ N/C",
+      "D": "2,4 × 10⁴ N/C",
+      "E": "1,0 × 10⁴ N/C"
+    },
+    "gabarito": "C",
+    "comentario": "E = k Q/d² = 9×10⁹·4×10⁻⁶/0,36 = 3,6×10⁴/0,36 = 1,0×10⁵ N/C.",
+    "fundamento": "Física: campo elétrico.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1181,
+    "disciplina": "Física",
+    "assunto": "Eletrostática",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Para a mesma carga Q = 4 μC, o potencial elétrico a 0,6 m dela é (k = 9 × 10⁹)",
+    "alternativas": {
+      "A": "1,0 × 10⁵ V",
+      "B": "3,6 × 10⁴ V",
+      "C": "6,0 × 10⁴ V",
+      "D": "6,0 × 10³ V",
+      "E": "2,4 × 10⁵ V"
+    },
+    "gabarito": "C",
+    "comentario": "V = k Q/d = 9×10⁹·4×10⁻⁶/0,6 = 3,6×10⁴/0,6 = 6,0×10⁴ V.",
+    "fundamento": "Física: potencial elétrico.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1182,
+    "disciplina": "Física",
+    "assunto": "Eletrostática",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "O trabalho do campo elétrico para deslocar uma carga de 2 μC entre dois pontos com diferença de potencial de 100 V é",
+    "alternativas": {
+      "A": "2 × 10⁻⁶ J",
+      "B": "2 × 10⁻² J",
+      "C": "2 × 10⁻⁴ J",
+      "D": "50 J",
+      "E": "5 × 10⁷ J"
+    },
+    "gabarito": "C",
+    "comentario": "W = q ΔV = 2×10⁻⁶·100 = 2×10⁻⁴ J.",
+    "fundamento": "Física: trabalho e potencial elétrico.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1183,
+    "disciplina": "Física",
+    "assunto": "Eletrostática",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um capacitor de 2 μF é ligado a uma fonte de 12 V. A energia armazenada é",
+    "alternativas": {
+      "A": "2,88 × 10⁻⁴ J",
+      "B": "2,4 × 10⁻⁵ J",
+      "C": "7,2 × 10⁻⁵ J",
+      "D": "1,2 × 10⁻⁵ J",
+      "E": "1,44 × 10⁻⁴ J"
+    },
+    "gabarito": "E",
+    "comentario": "E = ½ C V² = ½·2×10⁻⁶·144 = 1,44×10⁻⁴ J. (Q = C V = 24 μC.)",
+    "fundamento": "Física: capacitores.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1184,
+    "disciplina": "Física",
+    "assunto": "Eletrostática",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma pessoa dentro de um carro metálico fechado durante uma tempestade com raios está protegida principalmente pelo fenômeno de",
+    "alternativas": {
+      "A": "poder das pontas.",
+      "B": "indução magnética.",
+      "C": "blindagem eletrostática (gaiola de Faraday).",
+      "D": "efeito Joule.",
+      "E": "reflexão total."
+    },
+    "gabarito": "C",
+    "comentario": "Em um condutor oco o campo elétrico interno é nulo: é a blindagem eletrostática (gaiola de Faraday). O poder das pontas explica o para-raios.",
+    "fundamento": "Física: blindagem eletrostática.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1185,
+    "disciplina": "Física",
+    "assunto": "Eletricidade",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Resistores de 4 Ω e 6 Ω estão em série e ligados a uma fonte de 20 V. A tensão no resistor de 6 Ω é",
+    "alternativas": {
+      "A": "8 V",
+      "B": "20 V",
+      "C": "10 V",
+      "D": "2 V",
+      "E": "12 V"
+    },
+    "gabarito": "E",
+    "comentario": "R_eq = 10 Ω; i = 20/10 = 2 A. V = 6·2 = 12 V.",
+    "fundamento": "Física: associação em série.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1186,
+    "disciplina": "Física",
+    "assunto": "Eletricidade",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Dois resistores de 6 Ω e 3 Ω são associados em paralelo. A resistência equivalente é",
+    "alternativas": {
+      "A": "9 Ω",
+      "B": "4,5 Ω",
+      "C": "2 Ω",
+      "D": "3 Ω",
+      "E": "1,5 Ω"
+    },
+    "gabarito": "C",
+    "comentario": "R_eq = (6·3)/(6 + 3) = 18/9 = 2 Ω (sempre menor que a menor resistência).",
+    "fundamento": "Física: associação em paralelo.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1187,
+    "disciplina": "Física",
+    "assunto": "Eletricidade",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um resistor de 10 Ω é percorrido por 3 A durante 1 min. A energia dissipada por efeito Joule é",
+    "alternativas": {
+      "A": "90 J",
+      "B": "1.800 J",
+      "C": "5.400 J",
+      "D": "300 J",
+      "E": "540 J"
+    },
+    "gabarito": "C",
+    "comentario": "P = R i² = 10·9 = 90 W; Q = P Δt = 90·60 = 5.400 J.",
+    "fundamento": "Física: efeito Joule.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1188,
+    "disciplina": "Física",
+    "assunto": "Eletricidade",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um chuveiro de 5.400 W é usado 15 min por dia durante 30 dias. Com o kWh a R$ 0,80, o custo é",
+    "alternativas": {
+      "A": "R$ 32,40",
+      "B": "R$ 3,24",
+      "C": "R$ 40,50",
+      "D": "R$ 324,00",
+      "E": "R$ 16,20"
+    },
+    "gabarito": "A",
+    "comentario": "Energia = 5,4 kW · 7,5 h = 40,5 kWh. Custo = 40,5·0,80 = R$ 32,40.",
+    "fundamento": "Física: consumo de energia elétrica.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1189,
+    "disciplina": "Física",
+    "assunto": "Eletricidade",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um fio de cobre (ρ = 1,7 × 10⁻⁸ Ω·m) tem 100 m e seção de 1 mm². Sua resistência é",
+    "alternativas": {
+      "A": "17 Ω",
+      "B": "0,17 Ω",
+      "C": "1,7 × 10⁻⁶ Ω",
+      "D": "1,7 Ω",
+      "E": "170 Ω"
+    },
+    "gabarito": "D",
+    "comentario": "R = ρ L/A = 1,7×10⁻⁸·100/10⁻⁶ = 1,7 Ω.",
+    "fundamento": "Física: segunda lei de Ohm.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1190,
+    "disciplina": "Física",
+    "assunto": "Eletricidade",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Na rede elétrica, a tensão de pico é de cerca de 311 V. A tensão eficaz é aproximadamente",
+    "alternativas": {
+      "A": "311 V",
+      "B": "220 V",
+      "C": "440 V",
+      "D": "156 V",
+      "E": "110 V"
+    },
+    "gabarito": "B",
+    "comentario": "V_ef = V_pico/√2 = 311/1,41 ≈ 220 V.",
+    "fundamento": "Física: corrente alternada.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1191,
+    "disciplina": "Física",
+    "assunto": "Eletricidade",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em um circuito, o amperímetro e o voltímetro devem ser ligados, respectivamente,",
+    "alternativas": {
+      "A": "em paralelo e em série.",
+      "B": "ambos em série.",
+      "C": "ambos em paralelo.",
+      "D": "em série e em paralelo.",
+      "E": "em curto-circuito."
+    },
+    "gabarito": "D",
+    "comentario": "O amperímetro mede a corrente, por isso entra em série (resistência ideal nula); o voltímetro mede tensão e fica em paralelo (resistência ideal infinita).",
+    "fundamento": "Física: medidores elétricos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1192,
+    "disciplina": "Física",
+    "assunto": "Eletricidade",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um chuveiro de 4.400 W é projetado para 220 V. Sua resistência elétrica é",
+    "alternativas": {
+      "A": "22 Ω",
+      "B": "44 Ω",
+      "C": "0,02 Ω",
+      "D": "11 Ω",
+      "E": "4 Ω"
+    },
+    "gabarito": "D",
+    "comentario": "P = V²/R, então R = 220²/4.400 = 48.400/4.400 = 11 Ω.",
+    "fundamento": "Física: potência elétrica.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1193,
+    "disciplina": "Física",
+    "assunto": "Magnetismo",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um fio de 0,2 m, percorrido por 4 A, é perpendicular a um campo magnético de 0,5 T. A força magnética sobre o fio é",
+    "alternativas": {
+      "A": "4 N",
+      "B": "0,04 N",
+      "C": "0,2 N",
+      "D": "0,4 N",
+      "E": "1,6 N"
+    },
+    "gabarito": "D",
+    "comentario": "F = B i L sen 90° = 0,5·4·0,2 = 0,4 N.",
+    "fundamento": "Física: força magnética sobre fio.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1194,
+    "disciplina": "Física",
+    "assunto": "Magnetismo",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Sobre o campo magnético terrestre, é correto afirmar que",
+    "alternativas": {
+      "A": "o polo norte geográfico coincide exatamente com o polo norte magnético.",
+      "B": "a Terra não possui campo magnético.",
+      "C": "o polo norte geográfico está próximo do polo sul magnético.",
+      "D": "as linhas de campo são abertas.",
+      "E": "a agulha da bússola aponta para o sul geográfico."
+    },
+    "gabarito": "C",
+    "comentario": "A Terra é um grande ímã: o polo norte geográfico fica próximo ao polo sul magnético, e por isso o polo norte da agulha aponta para o norte geográfico.",
+    "fundamento": "Física: campo magnético terrestre.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1195,
+    "disciplina": "Física",
+    "assunto": "Magnetismo",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma partícula carregada entra com velocidade perpendicular a um campo magnético uniforme. Sobre seu movimento, é correto afirmar que",
+    "alternativas": {
+      "A": "aumenta a velocidade, pois a força realiza trabalho positivo.",
+      "B": "segue em linha reta.",
+      "C": "tem energia cinética variável.",
+      "D": "diminui o módulo da velocidade.",
+      "E": "descreve movimento circular uniforme, pois a força magnética não realiza trabalho."
+    },
+    "gabarito": "E",
+    "comentario": "A força magnética é perpendicular à velocidade: muda só a direção, não o módulo. Não realiza trabalho; a trajetória é circular uniforme.",
+    "fundamento": "Física: força magnética sobre cargas.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1196,
+    "disciplina": "Física",
+    "assunto": "Ondas e som",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma onda sonora de 170 Hz propaga-se no ar a 340 m/s. Seu comprimento de onda é",
+    "alternativas": {
+      "A": "0,5 m",
+      "B": "170 m",
+      "C": "340 m",
+      "D": "4 m",
+      "E": "2 m"
+    },
+    "gabarito": "E",
+    "comentario": "λ = v/f = 340/170 = 2 m.",
+    "fundamento": "Física: equação fundamental das ondas.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1197,
+    "disciplina": "Física",
+    "assunto": "Ondas e som",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um eco é ouvido 2 s após o som ser emitido (v = 340 m/s). A distância até o obstáculo é",
+    "alternativas": {
+      "A": "680 m",
+      "B": "170 m",
+      "C": "1.360 m",
+      "D": "340 m",
+      "E": "85 m"
+    },
+    "gabarito": "D",
+    "comentario": "O som vai e volta: d = v t/2 = 340·2/2 = 340 m.",
+    "fundamento": "Física: eco.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1198,
+    "disciplina": "Física",
+    "assunto": "Ondas e som",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Quando uma onda passa de um meio para outro, é correto afirmar que",
+    "alternativas": {
+      "A": "o comprimento de onda permanece constante.",
+      "B": "a frequência permanece constante.",
+      "C": "a velocidade permanece constante.",
+      "D": "a frequência muda, mas a velocidade não.",
+      "E": "o período se altera."
+    },
+    "gabarito": "B",
+    "comentario": "A frequência é determinada pela fonte e não muda; v e λ mudam, mantendo v = λ f.",
+    "fundamento": "Física: ondas em diferentes meios.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1199,
+    "disciplina": "Física",
+    "assunto": "Ondas e som",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Entre as ondas abaixo, a que NÃO se propaga no vácuo é",
+    "alternativas": {
+      "A": "a luz.",
+      "B": "o som.",
+      "C": "as ondas de rádio.",
+      "D": "os raios X.",
+      "E": "a radiação infravermelha."
+    },
+    "gabarito": "B",
+    "comentario": "O som é onda mecânica e exige meio material. As demais são eletromagnéticas.",
+    "fundamento": "Física: ondas mecânicas e eletromagnéticas.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1200,
+    "disciplina": "Física",
+    "assunto": "Óptica geométrica",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um raio de luz passa do ar (n = 1) para um meio, com ângulo de incidência de 60° e de refração de 30° (sen 60° = 0,87; sen 30° = 0,5). O índice de refração do meio é aproximadamente",
+    "alternativas": {
+      "A": "0,6",
+      "B": "1,0",
+      "C": "2,0",
+      "D": "1,7",
+      "E": "1,5"
+    },
+    "gabarito": "D",
+    "comentario": "Snell: 1·0,87 = n·0,5, então n = 1,74 ≈ 1,7.",
+    "fundamento": "Física: lei de Snell.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1201,
+    "disciplina": "Física",
+    "assunto": "Óptica geométrica",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Para a luz que vai de um meio de n = 2 para o ar (n = 1), o ângulo limite vale",
+    "alternativas": {
+      "A": "60°",
+      "B": "45°",
+      "C": "90°",
+      "D": "30°",
+      "E": "15°"
+    },
+    "gabarito": "D",
+    "comentario": "sen L = n_menor/n_maior = 1/2, então L = 30°.",
+    "fundamento": "Física: reflexão total.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1202,
+    "disciplina": "Física",
+    "assunto": "Óptica geométrica",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um espelho côncavo tem distância focal de 10 cm. Um objeto é colocado a 30 cm. A imagem formada é",
+    "alternativas": {
+      "A": "virtual, direita, menor e a 15 cm.",
+      "B": "real, invertida, do mesmo tamanho e a 30 cm.",
+      "C": "real, invertida, menor e a 15 cm do espelho.",
+      "D": "real, invertida, menor e a 7,5 cm.",
+      "E": "real, direita, maior e a 15 cm."
+    },
+    "gabarito": "C",
+    "comentario": "1/p' = 1/10 − 1/30 = 2/30, então p' = 15 cm (real). A = −p'/p = −0,5: invertida e menor.",
+    "fundamento": "Física: espelhos esféricos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1203,
+    "disciplina": "Física",
+    "assunto": "Óptica geométrica",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma lente convergente de distância focal 20 cm forma imagem de um objeto a 60 cm. A vergência da lente e a posição da imagem são",
+    "alternativas": {
+      "A": "0,2 di e 30 cm",
+      "B": "5 di e 15 cm",
+      "C": "−5 di e 30 cm",
+      "D": "5 di e 30 cm",
+      "E": "20 di e 60 cm"
+    },
+    "gabarito": "D",
+    "comentario": "V = 1/f = 1/0,2 = 5 di. 1/p' = 1/20 − 1/60 = 2/60, então p' = 30 cm.",
+    "fundamento": "Física: lentes esféricas.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1204,
+    "disciplina": "Física",
+    "assunto": "Óptica geométrica",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma pessoa míope corrige sua visão com lente",
+    "alternativas": {
+      "A": "divergente (vergência negativa).",
+      "B": "convergente (vergência positiva).",
+      "C": "plana.",
+      "D": "cilíndrica apenas.",
+      "E": "de vergência nula."
+    },
+    "gabarito": "A",
+    "comentario": "Na miopia a imagem forma-se antes da retina; usa-se lente divergente. Na hipermetropia, lente convergente.",
+    "fundamento": "Física: óptica da visão.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1205,
+    "disciplina": "Física",
+    "assunto": "Óptica geométrica",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma pessoa está a 3 m de um espelho plano. A distância entre a pessoa e sua imagem é",
+    "alternativas": {
+      "A": "3 m",
+      "B": "1,5 m",
+      "C": "9 m",
+      "D": "12 m",
+      "E": "6 m"
+    },
+    "gabarito": "E",
+    "comentario": "No espelho plano, a imagem fica simétrica ao objeto: 3 m + 3 m = 6 m.",
+    "fundamento": "Física: espelho plano.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1206,
+    "disciplina": "Física",
+    "assunto": "Dilatação térmica",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma barra de aço de 10 m (α = 1,2 × 10⁻⁵ °C⁻¹) é aquecida em 50 °C. A dilatação é de",
+    "alternativas": {
+      "A": "6 mm",
+      "B": "60 mm",
+      "C": "0,6 mm",
+      "D": "12 mm",
+      "E": "3 mm"
+    },
+    "gabarito": "A",
+    "comentario": "ΔL = L₀ α ΔT = 10·1,2×10⁻⁵·50 = 6×10⁻³ m = 6 mm.",
+    "fundamento": "Física: dilatação linear.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1207,
+    "disciplina": "Física",
+    "assunto": "Dilatação térmica",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um material tem coeficiente de dilatação linear α = 1 × 10⁻⁵ °C⁻¹. Seu coeficiente de dilatação volumétrica é",
+    "alternativas": {
+      "A": "2 × 10⁻⁵ °C⁻¹",
+      "B": "1 × 10⁻⁵ °C⁻¹",
+      "C": "9 × 10⁻⁵ °C⁻¹",
+      "D": "1 × 10⁻¹⁵ °C⁻¹",
+      "E": "3 × 10⁻⁵ °C⁻¹"
+    },
+    "gabarito": "E",
+    "comentario": "γ = 3α = 3 × 10⁻⁵ °C⁻¹ (e β = 2α).",
+    "fundamento": "Física: dilatação volumétrica.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1208,
+    "disciplina": "Física",
+    "assunto": "Dilatação térmica",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma chapa metálica com um furo circular é aquecida uniformemente. O diâmetro do furo",
+    "alternativas": {
+      "A": "aumenta, como se fosse do mesmo material da chapa.",
+      "B": "diminui, pois a chapa se expande para dentro.",
+      "C": "não se altera.",
+      "D": "aumenta apenas se o furo for grande.",
+      "E": "diminui apenas na região central."
+    },
+    "gabarito": "A",
+    "comentario": "O furo dilata como se fosse feito do material: ao aquecer, o diâmetro aumenta.",
+    "fundamento": "Física: dilatação de sólidos.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1209,
+    "disciplina": "Física",
+    "assunto": "Dilatação térmica",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A dilatação anômala da água faz com que, entre 0 °C e 4 °C, a água",
+    "alternativas": {
+      "A": "se dilate ao ser aquecida, com densidade mínima a 4 °C.",
+      "B": "mantenha o volume constante.",
+      "C": "se contraia ao ser aquecida, com densidade máxima a 4 °C.",
+      "D": "tenha densidade máxima a 0 °C.",
+      "E": "evapore mais rapidamente."
+    },
+    "gabarito": "C",
+    "comentario": "Entre 0 °C e 4 °C o volume diminui com o aquecimento; a 4 °C a densidade é máxima. Por isso o gelo flutua e lagos congelam por cima.",
+    "fundamento": "Física: dilatação anômala da água.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1210,
+    "disciplina": "Física",
+    "assunto": "Termodinâmica",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um gás ideal a 2 atm e 300 K é aquecido, a volume constante, até 450 K. A nova pressão é",
+    "alternativas": {
+      "A": "2,5 atm",
+      "B": "3 atm",
+      "C": "4 atm",
+      "D": "1,33 atm",
+      "E": "6 atm"
+    },
+    "gabarito": "B",
+    "comentario": "Isocórica: p₁/T₁ = p₂/T₂, então p₂ = 2·450/300 = 3 atm (temperaturas em kelvin).",
+    "fundamento": "Física: transformações gasosas.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1211,
+    "disciplina": "Física",
+    "assunto": "Termodinâmica",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Um gás recebe 500 J de calor e realiza 200 J de trabalho. A variação de sua energia interna é",
+    "alternativas": {
+      "A": "700 J",
+      "B": "−300 J",
+      "C": "300 J",
+      "D": "200 J",
+      "E": "500 J"
+    },
+    "gabarito": "C",
+    "comentario": "ΔU = Q − W = 500 − 200 = 300 J.",
+    "fundamento": "Física: 1ª lei da termodinâmica.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1212,
+    "disciplina": "Física",
+    "assunto": "Termodinâmica",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Médio",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Uma máquina térmica de Carnot opera entre 500 K e 300 K. Seu rendimento máximo é",
+    "alternativas": {
+      "A": "60%",
+      "B": "30%",
+      "C": "70%",
+      "D": "40%",
+      "E": "20%"
+    },
+    "gabarito": "D",
+    "comentario": "η = 1 − T_f/T_q = 1 − 300/500 = 0,4 = 40%.",
+    "fundamento": "Física: ciclo de Carnot.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1213,
+    "disciplina": "Física",
+    "assunto": "Termodinâmica",
+    "banca": "Instituto AOCP",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "A máquina de Carnot acima recebe 1.000 J da fonte quente por ciclo. O trabalho realizado é",
+    "alternativas": {
+      "A": "600 J",
+      "B": "1.000 J",
+      "C": "400 J",
+      "D": "200 J",
+      "E": "500 J"
+    },
+    "gabarito": "C",
+    "comentario": "W = η Q_q = 0,4·1.000 = 400 J (e rejeita 600 J à fonte fria).",
+    "fundamento": "Física: máquinas térmicas.",
+    "oficial": false,
+    "concurso": "CBMPE"
+  },
+
+  {
+    "id": 1214,
+    "disciplina": "Física",
+    "assunto": "Termodinâmica",
+    "banca": "IDECAN",
+    "ano": 2026,
+    "dificuldade": "Difícil",
+    "tipo": "Múltipla Escolha",
+    "enunciado": "Em uma expansão isotérmica de um gás ideal, é correto afirmar que",
+    "alternativas": {
+      "A": "o gás não troca calor com o ambiente.",
+      "B": "a variação de energia interna é nula e o calor recebido é igual ao trabalho realizado.",
+      "C": "a temperatura do gás aumenta.",
+      "D": "o trabalho realizado é nulo.",
+      "E": "a pressão permanece constante."
+    },
+    "gabarito": "B",
+    "comentario": "Na isotérmica T é constante, logo ΔU = 0 e, pela 1ª lei, Q = W.",
+    "fundamento": "Física: transformação isotérmica.",
+    "oficial": false,
+    "concurso": "CBMPE"
   }
 ];
