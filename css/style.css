@@ -537,3 +537,6 @@ main.view-wrap{ flex:1; width:100%; max-width:1180px; margin:0 auto; padding:28p
 .rd-cmd{line-height:1.6;margin:0 0 12px}
 .rd-txt{background:var(--paper);border-left:4px solid var(--accent);border-radius:8px;padding:10px 14px;margin-bottom:10px}
 .rd-txt p{margin:6px 0 0;line-height:1.65;font-family:Georgia,serif}
+.rd-oficial{margin:8px 0 8px 18px;padding:0}
+.rd-oficial li{margin-bottom:8px;line-height:1.4}
+@media(max-width:560px){.rd-crit-row{grid-template-columns:1fr auto}.rd-crit-row>.btn{grid-column:1/-1}}

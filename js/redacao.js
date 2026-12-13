@@ -29,7 +29,7 @@
       ]
     },
     cbmpe_soldado: {
-      nome: "CBMPE Soldado — edital (40 pontos, Instituto AOCP)",
+      nome: "CBMPE Soldado — edital (40 pontos, Instituto AOCP)", oficial: true,
       linhas: [15, 20],
       criterios: [
         { n: "Atendimento e desenvolvimento do tema", d: "Informatividade e argumentação: aborda o tema por inteiro, com ideias, hipóteses e argumentos pertinentes.", max: 10 },
@@ -50,7 +50,7 @@
     ]
     },
     cbmpe_oficial: {
-      nome: "CBMPE 2º Tenente — edital (30 pontos, Instituto AOCP)",
+      nome: "CBMPE 2º Tenente — edital (30 pontos, Instituto AOCP)", oficial: true,
       linhas: [15, 20],
       criterios: [
         { n: "Atendimento e desenvolvimento do tema", d: "Informatividade e argumentação: aborda o tema por inteiro, com ideias, hipóteses e argumentos pertinentes.", max: 8 },
@@ -253,7 +253,7 @@
   const palavras = s => (s.trim().match(/\S+/g) || []).length;
 
   function aplicarModelo(k) {
-    R.modelo = k; R.criterios = null;
+    R.modelo = k; R.criterios = null; R.editando = false;
     R.linhasMin = MODELOS[k].linhas[0]; R.linhasMax = MODELOS[k].linhas[1];
     R.penal = (MODELOS[k].penal || PENAL_PADRAO).slice();
   }
@@ -299,6 +299,7 @@
 
   function p1() {
     const crit = criterios();
+    const oficial = !!(MODELOS[R.modelo] && MODELOS[R.modelo].oficial) && !R.criterios && !R.editando;
     const dt = detectarLinhas(R.textoEdital);
     return `
     <div class="card">
@@ -309,7 +310,16 @@
       </label>
       <p class="hint" id="rdDetect">${dt ? `🔎 Encontrei "${dt[0]} a ${dt[1]} linhas" no texto e usei como extensão.` : "Se o edital trouxer outros critérios, ajuste a tabela abaixo ou cole o trecho: ele vai junto no pedido de correção e vale mais que o modelo."}</p>
     </div>
-    <div class="card">
+    ${oficial ? `<div class="card">
+      <h3>✅ Critérios do edital já aplicados</h3>
+      <p class="hint">${esc(MODELOS[R.modelo].nome)}. Você não precisa ajustar nada: a correção usa exatamente isto.</p>
+      <ol class="rd-oficial">${crit.map(c => `<li><b>${esc(c.n)}</b> — até <b>${c.max} pts</b><br><span class="hint">${esc(c.d)}</span></li>`).join("")}</ol>
+      <p><strong>Total: ${totalMax()} pontos</strong> · Texto de ${R.linhasMin} a ${R.linhasMax} linhas</p>
+      <h4 style="margin:14px 0 6px">Nota zero e eliminação</h4>
+      <ul class="rd-oficial">${R.penal.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+      <p class="hint">Fonte: Tabela 12.2 e item 12.8 do edital (conferido em resumos do edital; confirme no PDF oficial).</p>
+      <div class="pl-row"><button class="btn btn-ghost btn-sm" id="rdEditar">Ajustar manualmente</button></div>
+    </div>` : `<div class="card">
       <h3>Critérios de pontuação</h3>
       <p class="hint">Os modelos CBMPE seguem a Tabela 12.2 do edital (Soldado: 4 critérios de 10 pontos = 40; 2º Tenente: 8+8+7+7 = 30). Os demais são aproximados: confira com o seu edital e edite os pontos à vontade.</p>
       <div class="pl-row" style="margin-bottom:10px">${Object.keys(MODELOS).map(k => `<button class="btn btn-sm ${R.modelo === k && !R.criterios ? "btn-accent" : "btn-ghost"}" data-rd-modelo="${k}">${esc(MODELOS[k].nome)}</button>`).join("")}</div>
@@ -327,7 +337,7 @@
       <h4 style="margin:14px 0 6px">Penalidades e regras eliminatórias</h4>
       <textarea class="rd-in" id="rdPenal" rows="5">${esc(R.penal.join("\n"))}</textarea>
       <p class="hint">Uma por linha. Confira no edital o que realmente zera ou desconta.</p>
-    </div>
+    </div>`}
     <div class="pl-nav"><span></span><button class="btn btn-accent" id="rdIr2" ${R.edital ? "" : "disabled"}>Ver temas prováveis →</button></div>`;
   }
 
@@ -465,6 +475,7 @@
     $$("[data-rd-cn],[data-rd-cd]").forEach(e => e.addEventListener("change", lerCrit));
     $$("[data-rd-cm]").forEach(e => e.addEventListener("input", () => { lerCrit(); $("#rdTotal").textContent = "Total: " + totalMax() + " pontos"; }));
     $$("[data-rd-delcrit]").forEach(b => b.addEventListener("click", () => { const c = lerCrit(); c.splice(+b.dataset.rdDelcrit, 1); R.criterios = c; salvar(); render(); }));
+    const ed2 = $("#rdEditar"); if (ed2) ed2.addEventListener("click", () => { R.editando = true; salvar(); render(); });
     const add = $("#rdAddCrit"); if (add) add.addEventListener("click", () => { const c = lerCrit(); c.push({ n: "Novo critério", d: "", max: 10 }); R.criterios = c; salvar(); render(); });
     const lmin = $("#rdLMin"), lmax = $("#rdLMax");
     if (lmin) { lmin.addEventListener("change", () => { R.linhasMin = Math.max(1, +lmin.value || 1); salvar(); }); lmax.addEventListener("change", () => { R.linhasMax = Math.max(1, +lmax.value || 1); salvar(); }); }
